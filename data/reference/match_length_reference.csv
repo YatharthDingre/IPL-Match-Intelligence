@@ -1,0 +1,1170 @@
+match_id,reference_date,reference_first_team,reference_chasing_team,reference_target_runs,reference_target_overs,reference_method,reference_provider,reference_source,reference_license
+335982,2008-04-18,Kolkata Knight Riders,Royal Challengers Bangalore,223.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+335983,2008-04-19,Chennai Super Kings,Kings XI Punjab,241.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+335984,2008-04-19,Rajasthan Royals,Delhi Daredevils,130.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+335985,2008-04-20,Mumbai Indians,Royal Challengers Bangalore,166.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+335986,2008-04-20,Deccan Chargers,Kolkata Knight Riders,111.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+335987,2008-04-21,Kings XI Punjab,Rajasthan Royals,167.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+335988,2008-04-22,Deccan Chargers,Delhi Daredevils,143.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+335989,2008-04-23,Chennai Super Kings,Mumbai Indians,209.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+335990,2008-04-24,Deccan Chargers,Rajasthan Royals,215.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+335991,2008-04-25,Kings XI Punjab,Mumbai Indians,183.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+335992,2008-04-26,Royal Challengers Bangalore,Rajasthan Royals,136.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+335993,2008-04-26,Kolkata Knight Riders,Chennai Super Kings,148.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+335994,2008-04-27,Mumbai Indians,Deccan Chargers,155.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+335995,2008-04-27,Delhi Daredevils,Kings XI Punjab,159.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+335996,2008-04-28,Chennai Super Kings,Royal Challengers Bangalore,179.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+335997,2008-04-29,Kolkata Knight Riders,Mumbai Indians,138.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+335998,2008-04-30,Delhi Daredevils,Royal Challengers Bangalore,192.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+335999,2008-05-01,Deccan Chargers,Kings XI Punjab,165.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+336000,2008-05-01,Rajasthan Royals,Kolkata Knight Riders,197.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+336001,2008-05-02,Chennai Super Kings,Delhi Daredevils,170.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+336002,2008-05-25,Deccan Chargers,Royal Challengers Bangalore,166.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+336003,2008-05-03,Kings XI Punjab,Kolkata Knight Riders,179.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+336004,2008-05-04,Mumbai Indians,Delhi Daredevils,163.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+336005,2008-05-04,Chennai Super Kings,Rajasthan Royals,110.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+336006,2008-05-05,Royal Challengers Bangalore,Kings XI Punjab,127.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+336007,2008-05-06,Chennai Super Kings,Deccan Chargers,145.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+336008,2008-05-07,Rajasthan Royals,Mumbai Indians,104.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+336009,2008-05-08,Delhi Daredevils,Chennai Super Kings,188.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+336010,2008-05-08,Kolkata Knight Riders,Royal Challengers Bangalore,130.0,16.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+336011,2008-05-09,Deccan Chargers,Rajasthan Royals,141.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+336012,2008-05-28,Royal Challengers Bangalore,Mumbai Indians,123.0,18.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+336013,2008-05-10,Chennai Super Kings,Kings XI Punjab,182.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+336014,2008-05-11,Kolkata Knight Riders,Deccan Chargers,205.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+336015,2008-05-11,Delhi Daredevils,Rajasthan Royals,157.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+336016,2008-05-12,Royal Challengers Bangalore,Kings XI Punjab,144.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+336017,2008-05-13,Kolkata Knight Riders,Delhi Daredevils,134.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+336018,2008-05-14,Chennai Super Kings,Mumbai Indians,157.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+336019,2008-05-28,Kings XI Punjab,Rajasthan Royals,222.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+336020,2008-05-15,Delhi Daredevils,Deccan Chargers,195.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+336021,2008-05-16,Kolkata Knight Riders,Mumbai Indians,68.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+336022,2008-05-17,Delhi Daredevils,Kings XI Punjab,89.0,8.0,D/L,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+336023,2008-05-17,Rajasthan Royals,Royal Challengers Bangalore,198.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+336024,2008-05-18,Mumbai Indians,Deccan Chargers,179.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+336025,2008-05-18,Kolkata Knight Riders,Chennai Super Kings,53.0,8.0,D/L,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+336026,2008-05-19,Royal Challengers Bangalore,Delhi Daredevils,155.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+336027,2008-05-20,Kolkata Knight Riders,Rajasthan Royals,148.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+336028,2008-05-21,Kings XI Punjab,Mumbai Indians,190.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+336029,2008-05-21,Royal Challengers Bangalore,Chennai Super Kings,127.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+336031,2008-05-23,Deccan Chargers,Kings XI Punjab,176.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+336032,2008-05-24,Mumbai Indians,Delhi Daredevils,177.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+336033,2008-05-24,Rajasthan Royals,Chennai Super Kings,212.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+336034,2008-05-03,Royal Challengers Bangalore,Deccan Chargers,157.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+336035,2008-05-25,Kings XI Punjab,Kolkata Knight Riders,175.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+336036,2008-05-26,Mumbai Indians,Rajasthan Royals,146.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+336037,2008-05-27,Deccan Chargers,Chennai Super Kings,148.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+336038,2008-05-30,Rajasthan Royals,Delhi Daredevils,193.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+336039,2008-05-31,Kings XI Punjab,Chennai Super Kings,113.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+336040,2008-06-01,Chennai Super Kings,Rajasthan Royals,164.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+392181,2009-04-18,Mumbai Indians,Chennai Super Kings,166.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+392182,2009-04-18,Royal Challengers Bangalore,Rajasthan Royals,134.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+392183,2009-04-19,Kings XI Punjab,Delhi Daredevils,54.0,6.0,D/L,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+392184,2009-04-19,Kolkata Knight Riders,Deccan Chargers,102.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+392185,2009-04-20,Chennai Super Kings,Royal Challengers Bangalore,180.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+392186,2009-04-21,Kings XI Punjab,Kolkata Knight Riders,69.0,9.2,D/L,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+392188,2009-04-22,Deccan Chargers,Royal Challengers Bangalore,185.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+392189,2009-04-23,Delhi Daredevils,Chennai Super Kings,190.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+392190,2009-04-23,Rajasthan Royals,Kolkata Knight Riders,151.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+392191,2009-04-24,Royal Challengers Bangalore,Kings XI Punjab,169.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+392192,2009-04-25,Deccan Chargers,Mumbai Indians,169.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+392194,2009-04-26,Royal Challengers Bangalore,Delhi Daredevils,150.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+392195,2009-04-26,Kings XI Punjab,Rajasthan Royals,140.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+392196,2009-04-27,Chennai Super Kings,Deccan Chargers,166.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+392197,2009-04-27,Mumbai Indians,Kolkata Knight Riders,188.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+392198,2009-04-28,Delhi Daredevils,Rajasthan Royals,144.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+392199,2009-04-29,Kolkata Knight Riders,Royal Challengers Bangalore,140.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+392200,2009-04-29,Kings XI Punjab,Mumbai Indians,120.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+392201,2009-04-30,Deccan Chargers,Delhi Daredevils,149.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+392202,2009-04-30,Chennai Super Kings,Rajasthan Royals,165.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+392203,2009-05-01,Mumbai Indians,Kolkata Knight Riders,149.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+392204,2009-05-01,Royal Challengers Bangalore,Kings XI Punjab,146.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+392205,2009-05-02,Deccan Chargers,Rajasthan Royals,142.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+392206,2009-05-02,Chennai Super Kings,Delhi Daredevils,164.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+392207,2009-05-03,Kolkata Knight Riders,Kings XI Punjab,154.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+392208,2009-05-03,Mumbai Indians,Royal Challengers Bangalore,150.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+392209,2009-05-04,Chennai Super Kings,Deccan Chargers,179.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+392210,2009-05-05,Rajasthan Royals,Kings XI Punjab,212.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+392211,2009-05-05,Kolkata Knight Riders,Delhi Daredevils,155.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+392212,2009-05-06,Deccan Chargers,Mumbai Indians,146.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+392213,2009-05-07,Royal Challengers Bangalore,Rajasthan Royals,106.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+392214,2009-05-07,Chennai Super Kings,Kings XI Punjab,187.0,18.0,D/L,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+392215,2009-05-08,Mumbai Indians,Delhi Daredevils,117.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+392216,2009-05-09,Deccan Chargers,Kings XI Punjab,169.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+392217,2009-05-09,Rajasthan Royals,Chennai Super Kings,141.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+392218,2009-05-10,Mumbai Indians,Royal Challengers Bangalore,158.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+392219,2009-05-10,Kolkata Knight Riders,Delhi Daredevils,124.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+392220,2009-05-11,Deccan Chargers,Rajasthan Royals,167.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+392221,2009-05-12,Kolkata Knight Riders,Royal Challengers Bangalore,174.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+392222,2009-05-12,Kings XI Punjab,Mumbai Indians,120.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+392223,2009-05-13,Delhi Daredevils,Deccan Chargers,174.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+392224,2009-05-14,Chennai Super Kings,Royal Challengers Bangalore,130.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+392225,2009-05-14,Rajasthan Royals,Mumbai Indians,146.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+392226,2009-05-15,Delhi Daredevils,Kings XI Punjab,121.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+392227,2009-05-16,Mumbai Indians,Chennai Super Kings,148.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+392228,2009-05-16,Kolkata Knight Riders,Deccan Chargers,161.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+392229,2009-05-17,Kings XI Punjab,Deccan Chargers,135.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+392230,2009-05-17,Delhi Daredevils,Rajasthan Royals,151.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+392231,2009-05-18,Chennai Super Kings,Kolkata Knight Riders,189.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+392232,2009-05-19,Delhi Daredevils,Royal Challengers Bangalore,135.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+392233,2009-05-20,Rajasthan Royals,Kolkata Knight Riders,102.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+392234,2009-05-20,Chennai Super Kings,Kings XI Punjab,117.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+392235,2009-05-21,Mumbai Indians,Delhi Daredevils,166.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+392236,2009-05-21,Royal Challengers Bangalore,Deccan Chargers,171.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+392237,2009-05-22,Delhi Daredevils,Deccan Chargers,154.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+392238,2009-05-23,Chennai Super Kings,Royal Challengers Bangalore,147.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+392239,2009-05-24,Deccan Chargers,Royal Challengers Bangalore,144.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+419106,2010-03-12,Kolkata Knight Riders,Deccan Chargers,162.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+419107,2010-03-13,Mumbai Indians,Rajasthan Royals,213.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+419108,2010-03-13,Kings XI Punjab,Delhi Daredevils,143.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+419109,2010-03-14,Royal Challengers Bangalore,Kolkata Knight Riders,136.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+419110,2010-03-14,Deccan Chargers,Chennai Super Kings,191.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+419111,2010-03-15,Rajasthan Royals,Delhi Daredevils,142.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+419112,2010-03-16,Kings XI Punjab,Royal Challengers Bangalore,204.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+419113,2010-03-16,Chennai Super Kings,Kolkata Knight Riders,165.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+419114,2010-03-17,Mumbai Indians,Delhi Daredevils,219.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+419115,2010-03-18,Rajasthan Royals,Royal Challengers Bangalore,93.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+419116,2010-03-19,Delhi Daredevils,Chennai Super Kings,186.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+419117,2010-03-19,Deccan Chargers,Kings XI Punjab,171.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+419118,2010-03-20,Rajasthan Royals,Kolkata Knight Riders,169.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+419119,2010-03-20,Mumbai Indians,Royal Challengers Bangalore,152.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+419120,2010-03-21,Deccan Chargers,Delhi Daredevils,172.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+419121,2010-03-21,Kings XI Punjab,Chennai Super Kings,137.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+419122,2010-03-22,Kolkata Knight Riders,Mumbai Indians,156.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+419123,2010-03-23,Royal Challengers Bangalore,Chennai Super Kings,172.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+419124,2010-03-24,Rajasthan Royals,Kings XI Punjab,184.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+419125,2010-03-25,Chennai Super Kings,Mumbai Indians,181.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+419126,2010-03-26,Deccan Chargers,Rajasthan Royals,149.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+419127,2010-03-27,Kolkata Knight Riders,Kings XI Punjab,184.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+419128,2010-03-25,Delhi Daredevils,Royal Challengers Bangalore,184.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+419129,2010-03-28,Rajasthan Royals,Chennai Super Kings,178.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+419130,2010-03-28,Mumbai Indians,Deccan Chargers,173.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+419131,2010-03-29,Delhi Daredevils,Kolkata Knight Riders,178.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+419132,2010-03-30,Kings XI Punjab,Mumbai Indians,164.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+419133,2010-03-31,Royal Challengers Bangalore,Chennai Super Kings,162.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+419134,2010-03-31,Delhi Daredevils,Rajasthan Royals,189.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+419135,2010-04-01,Kolkata Knight Riders,Deccan Chargers,182.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+419136,2010-04-02,Kings XI Punjab,Royal Challengers Bangalore,182.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+419137,2010-04-03,Chennai Super Kings,Rajasthan Royals,247.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+419138,2010-04-03,Mumbai Indians,Deccan Chargers,179.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+419139,2010-04-04,Kolkata Knight Riders,Kings XI Punjab,201.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+419140,2010-04-04,Delhi Daredevils,Royal Challengers Bangalore,185.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+419141,2010-04-05,Rajasthan Royals,Deccan Chargers,160.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+419142,2010-04-06,Chennai Super Kings,Mumbai Indians,166.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+419143,2010-04-07,Kings XI Punjab,Rajasthan Royals,154.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+419144,2010-04-07,Kolkata Knight Riders,Delhi Daredevils,182.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+419145,2010-04-08,Royal Challengers Bangalore,Deccan Chargers,185.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+419146,2010-04-09,Mumbai Indians,Kings XI Punjab,155.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+419147,2010-04-10,Chennai Super Kings,Deccan Chargers,139.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+419148,2010-04-10,Kolkata Knight Riders,Royal Challengers Bangalore,161.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+419149,2010-04-11,Delhi Daredevils,Kings XI Punjab,112.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+419150,2010-04-11,Mumbai Indians,Rajasthan Royals,175.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+419151,2010-04-12,Deccan Chargers,Royal Challengers Bangalore,152.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+419152,2010-04-13,Mumbai Indians,Delhi Daredevils,184.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+419153,2010-04-13,Kolkata Knight Riders,Chennai Super Kings,140.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+419154,2010-04-14,Rajasthan Royals,Royal Challengers Bangalore,131.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+419155,2010-04-15,Chennai Super Kings,Delhi Daredevils,113.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+419156,2010-04-16,Kings XI Punjab,Deccan Chargers,175.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+419157,2010-04-17,Mumbai Indians,Royal Challengers Bangalore,192.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+419158,2010-04-17,Rajasthan Royals,Kolkata Knight Riders,133.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+419159,2010-04-18,Kings XI Punjab,Chennai Super Kings,193.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+419160,2010-04-18,Deccan Chargers,Delhi Daredevils,146.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+419161,2010-04-19,Mumbai Indians,Kolkata Knight Riders,134.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+419162,2010-04-21,Mumbai Indians,Royal Challengers Bangalore,185.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+419163,2010-04-22,Chennai Super Kings,Deccan Chargers,143.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+419164,2010-04-24,Deccan Chargers,Royal Challengers Bangalore,83.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+419165,2010-04-25,Chennai Super Kings,Mumbai Indians,169.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+501198,2011-04-08,Chennai Super Kings,Kolkata Knight Riders,154.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+501199,2011-04-09,Deccan Chargers,Rajasthan Royals,138.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+501200,2011-04-09,Kochi Tuskers Kerala,Royal Challengers Bangalore,162.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+501201,2011-04-10,Delhi Daredevils,Mumbai Indians,96.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+501202,2011-04-10,Kings XI Punjab,Pune Warriors,113.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+501203,2011-04-11,Kolkata Knight Riders,Deccan Chargers,164.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+501204,2011-04-12,Delhi Daredevils,Rajasthan Royals,152.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+501205,2011-04-12,Royal Challengers Bangalore,Mumbai Indians,141.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+501206,2011-04-13,Chennai Super Kings,Kings XI Punjab,189.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+501207,2011-04-13,Kochi Tuskers Kerala,Pune Warriors,149.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+501208,2011-04-14,Deccan Chargers,Royal Challengers Bangalore,176.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+501209,2011-04-15,Rajasthan Royals,Kolkata Knight Riders,160.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+501210,2011-04-15,Mumbai Indians,Kochi Tuskers Kerala,183.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+501211,2011-04-16,Chennai Super Kings,Royal Challengers Bangalore,184.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+501212,2011-04-16,Deccan Chargers,Kings XI Punjab,166.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+501213,2011-04-17,Pune Warriors,Delhi Daredevils,188.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+501214,2011-04-17,Rajasthan Royals,Kolkata Knight Riders,82.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+501215,2011-04-18,Chennai Super Kings,Kochi Tuskers Kerala,135.0,17.0,D/L,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+501216,2011-04-19,Deccan Chargers,Delhi Daredevils,169.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+501218,2011-04-20,Pune Warriors,Mumbai Indians,119.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+501219,2011-04-20,Kochi Tuskers Kerala,Kolkata Knight Riders,133.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+501220,2011-04-21,Kings XI Punjab,Rajasthan Royals,196.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+501221,2011-04-22,Mumbai Indians,Chennai Super Kings,165.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+501222,2011-04-22,Kolkata Knight Riders,Royal Challengers Bangalore,172.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+501223,2011-04-23,Delhi Daredevils,Kings XI Punjab,232.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+501224,2011-04-24,Mumbai Indians,Deccan Chargers,173.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+501225,2011-04-24,Kochi Tuskers Kerala,Rajasthan Royals,110.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+501226,2011-04-25,Chennai Super Kings,Pune Warriors,143.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+501227,2011-04-26,Delhi Daredevils,Royal Challengers Bangalore,161.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+501228,2011-04-27,Pune Warriors,Chennai Super Kings,142.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+501229,2011-04-27,Deccan Chargers,Kochi Tuskers Kerala,130.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+501230,2011-04-28,Kolkata Knight Riders,Delhi Daredevils,149.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+501231,2011-04-29,Mumbai Indians,Rajasthan Royals,95.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+501232,2011-04-29,Royal Challengers Bangalore,Pune Warriors,182.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+501233,2011-04-30,Delhi Daredevils,Kochi Tuskers Kerala,158.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+501234,2011-04-30,Kings XI Punjab,Kolkata Knight Riders,120.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+501235,2011-05-01,Pune Warriors,Rajasthan Royals,144.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+501236,2011-05-01,Chennai Super Kings,Deccan Chargers,166.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+501237,2011-05-02,Mumbai Indians,Kings XI Punjab,160.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+501238,2011-05-02,Delhi Daredevils,Kochi Tuskers Kerala,141.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+501239,2011-05-03,Kolkata Knight Riders,Deccan Chargers,170.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+501240,2011-05-04,Rajasthan Royals,Chennai Super Kings,148.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+501241,2011-05-04,Mumbai Indians,Pune Warriors,161.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+501242,2011-05-05,Kochi Tuskers Kerala,Kolkata Knight Riders,157.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+501243,2011-05-05,Deccan Chargers,Delhi Daredevils,176.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+501244,2011-05-06,Royal Challengers Bangalore,Kings XI Punjab,206.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+501245,2011-05-07,Chennai Super Kings,Kolkata Knight Riders,52.0,10.0,D/L,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+501246,2011-05-07,Mumbai Indians,Delhi Daredevils,179.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+501247,2011-05-08,Kochi Tuskers Kerala,Royal Challengers Bangalore,126.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+501248,2011-05-08,Kings XI Punjab,Pune Warriors,120.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+501249,2011-05-09,Chennai Super Kings,Rajasthan Royals,197.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+501250,2011-05-10,Deccan Chargers,Pune Warriors,137.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+501251,2011-05-10,Kings XI Punjab,Mumbai Indians,164.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+501252,2011-05-11,Rajasthan Royals,Royal Challengers Bangalore,147.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+501253,2011-05-12,Chennai Super Kings,Delhi Daredevils,177.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+501254,2011-05-13,Kochi Tuskers Kerala,Kings XI Punjab,179.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+501255,2011-05-14,Kolkata Knight Riders,Royal Challengers Bangalore,102.0,13.0,D/L,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+501256,2011-05-14,Deccan Chargers,Mumbai Indians,136.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+501257,2011-05-15,Kings XI Punjab,Delhi Daredevils,171.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+501258,2011-05-15,Rajasthan Royals,Kochi Tuskers Kerala,98.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+501259,2011-05-16,Pune Warriors,Deccan Chargers,137.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+501260,2011-05-17,Kings XI Punjab,Royal Challengers Bangalore,233.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+501261,2011-05-18,Chennai Super Kings,Kochi Tuskers Kerala,153.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+501262,2011-05-19,Pune Warriors,Kolkata Knight Riders,119.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+501263,2011-05-20,Mumbai Indians,Rajasthan Royals,134.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+501264,2011-05-21,Deccan Chargers,Kings XI Punjab,199.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+501265,2011-05-21,Delhi Daredevils,,,,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+501266,2011-05-22,Chennai Super Kings,Royal Challengers Bangalore,129.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+501267,2011-05-22,Kolkata Knight Riders,Mumbai Indians,176.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+501268,2011-05-24,Royal Challengers Bangalore,Chennai Super Kings,176.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+501269,2011-05-25,Kolkata Knight Riders,Mumbai Indians,148.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+501270,2011-05-27,Royal Challengers Bangalore,Mumbai Indians,186.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+501271,2011-05-28,Chennai Super Kings,Royal Challengers Bangalore,206.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+548306,2012-04-04,Chennai Super Kings,Mumbai Indians,113.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+548307,2012-04-05,Kolkata Knight Riders,Delhi Daredevils,98.0,12.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+548308,2012-04-06,Pune Warriors,Mumbai Indians,130.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+548309,2012-04-06,Rajasthan Royals,Kings XI Punjab,192.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+548310,2012-04-07,Royal Challengers Bangalore,Delhi Daredevils,158.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+548311,2012-04-07,Chennai Super Kings,Deccan Chargers,194.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+548312,2012-04-08,Rajasthan Royals,Kolkata Knight Riders,165.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+548313,2012-04-08,Pune Warriors,Kings XI Punjab,167.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+548314,2012-04-09,Deccan Chargers,Mumbai Indians,139.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+548315,2012-04-10,Kolkata Knight Riders,Royal Challengers Bangalore,166.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+548316,2012-04-10,Chennai Super Kings,Delhi Daredevils,111.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+548317,2012-04-11,Mumbai Indians,Rajasthan Royals,198.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+548318,2012-04-12,Royal Challengers Bangalore,Chennai Super Kings,206.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+548319,2012-04-12,Pune Warriors,Kings XI Punjab,116.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+548320,2012-04-13,Rajasthan Royals,Kolkata Knight Riders,132.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+548321,2012-04-19,Deccan Chargers,Delhi Daredevils,158.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+548322,2012-04-14,Chennai Super Kings,Pune Warriors,156.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+548323,2012-04-15,Kings XI Punjab,Kolkata Knight Riders,135.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+548324,2012-04-15,Rajasthan Royals,Royal Challengers Bangalore,196.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+548325,2012-04-16,Mumbai Indians,Delhi Daredevils,93.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+548326,2012-04-17,Deccan Chargers,Rajasthan Royals,197.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+548327,2012-04-17,Pune Warriors,Royal Challengers Bangalore,183.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+548328,2012-04-18,Kings XI Punjab,Kolkata Knight Riders,125.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+548329,2012-05-10,Deccan Chargers,Delhi Daredevils,188.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+548330,2012-04-19,Chennai Super Kings,Pune Warriors,165.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+548331,2012-04-20,Kings XI Punjab,Royal Challengers Bangalore,164.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+548332,2012-04-21,Rajasthan Royals,Chennai Super Kings,147.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+548333,2012-04-21,Pune Warriors,Delhi Daredevils,193.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+548334,2012-04-22,Mumbai Indians,Kings XI Punjab,164.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+548335,2012-04-22,Deccan Chargers,Kolkata Knight Riders,127.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+548336,2012-04-23,Royal Challengers Bangalore,Rajasthan Royals,190.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+548337,2012-04-24,Pune Warriors,Delhi Daredevils,147.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+548339,2012-04-25,Kings XI Punjab,Mumbai Indians,169.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+548341,2012-04-26,Deccan Chargers,Pune Warriors,178.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+548342,2012-04-27,Delhi Daredevils,Mumbai Indians,208.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+548343,2012-04-28,Kings XI Punjab,Chennai Super Kings,157.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+548344,2012-04-28,Kolkata Knight Riders,Royal Challengers Bangalore,191.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+548345,2012-04-29,Delhi Daredevils,Rajasthan Royals,153.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+548346,2012-04-29,Deccan Chargers,Mumbai Indians,101.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+548347,2012-04-30,Chennai Super Kings,Kolkata Knight Riders,140.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+548348,2012-05-01,Deccan Chargers,Pune Warriors,187.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+548349,2012-05-01,Rajasthan Royals,Delhi Daredevils,142.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+548350,2012-05-02,Royal Challengers Bangalore,Kings XI Punjab,159.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+548351,2012-05-03,Mumbai Indians,Pune Warriors,121.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+548352,2012-05-04,Chennai Super Kings,Deccan Chargers,161.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+548353,2012-05-05,Kolkata Knight Riders,Pune Warriors,151.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+548354,2012-05-05,Rajasthan Royals,Kings XI Punjab,178.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+548355,2012-05-06,Chennai Super Kings,Mumbai Indians,174.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+548356,2012-05-06,Deccan Chargers,Royal Challengers Bangalore,182.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+548357,2012-05-07,Delhi Daredevils,Kolkata Knight Riders,154.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+548358,2012-05-08,Pune Warriors,Rajasthan Royals,126.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+548359,2012-05-08,Kings XI Punjab,Deccan Chargers,171.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+548360,2012-05-09,Mumbai Indians,Royal Challengers Bangalore,142.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+548361,2012-05-10,Rajasthan Royals,Chennai Super Kings,127.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+548362,2012-05-11,Royal Challengers Bangalore,Pune Warriors,174.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+548363,2012-05-12,Mumbai Indians,Kolkata Knight Riders,183.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+548364,2012-05-12,Delhi Daredevils,Chennai Super Kings,115.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+548365,2012-05-13,Rajasthan Royals,Pune Warriors,171.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+548366,2012-05-13,Deccan Chargers,Kings XI Punjab,191.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+548367,2012-05-14,Royal Challengers Bangalore,Mumbai Indians,172.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+548368,2012-05-14,Kolkata Knight Riders,Chennai Super Kings,159.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+548369,2012-05-15,Kings XI Punjab,Delhi Daredevils,137.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+548370,2012-05-16,Kolkata Knight Riders,Mumbai Indians,141.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+548371,2012-05-17,Chennai Super Kings,Kings XI Punjab,121.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+548372,2012-05-17,Royal Challengers Bangalore,Delhi Daredevils,216.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+548373,2012-05-18,Rajasthan Royals,Deccan Chargers,127.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+548374,2012-05-19,Kings XI Punjab,Delhi Daredevils,142.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+548375,2012-05-19,Kolkata Knight Riders,Pune Warriors,137.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+548376,2012-05-20,Deccan Chargers,Royal Challengers Bangalore,133.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+548377,2012-05-20,Rajasthan Royals,Mumbai Indians,163.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+548378,2012-05-22,Kolkata Knight Riders,Delhi Daredevils,163.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+548379,2012-05-23,Chennai Super Kings,Mumbai Indians,188.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+548380,2012-05-25,Chennai Super Kings,Delhi Daredevils,223.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+548381,2012-05-27,Chennai Super Kings,Kolkata Knight Riders,191.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+597998,2013-04-03,Delhi Daredevils,Kolkata Knight Riders,129.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+597999,2013-04-04,Royal Challengers Bangalore,Mumbai Indians,157.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+598000,2013-04-05,Sunrisers Hyderabad,Pune Warriors,127.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+598001,2013-04-06,Rajasthan Royals,Delhi Daredevils,166.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+598002,2013-04-06,Mumbai Indians,Chennai Super Kings,149.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+598003,2013-04-07,Pune Warriors,Kings XI Punjab,100.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+598004,2013-04-07,Royal Challengers Bangalore,Sunrisers Hyderabad,131.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+598005,2013-04-08,Rajasthan Royals,Kolkata Knight Riders,145.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+598006,2013-04-09,Mumbai Indians,Delhi Daredevils,210.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+598007,2013-04-10,Kings XI Punjab,Chennai Super Kings,139.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+598008,2013-04-11,Kolkata Knight Riders,Royal Challengers Bangalore,155.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+598009,2013-04-11,Rajasthan Royals,Pune Warriors,146.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+598010,2013-04-12,Delhi Daredevils,Sunrisers Hyderabad,115.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+598011,2013-04-13,Mumbai Indians,Pune Warriors,184.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+598012,2013-04-13,Royal Challengers Bangalore,Chennai Super Kings,166.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+598013,2013-04-14,Kolkata Knight Riders,Sunrisers Hyderabad,181.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+598014,2013-04-14,Kings XI Punjab,Rajasthan Royals,125.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+598015,2013-04-15,Pune Warriors,Chennai Super Kings,160.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+598016,2013-04-16,Kings XI Punjab,Kolkata Knight Riders,158.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+598017,2013-04-16,Delhi Daredevils,Royal Challengers Bangalore,153.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+598018,2013-04-17,Sunrisers Hyderabad,Pune Warriors,120.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+598019,2013-04-17,Rajasthan Royals,Mumbai Indians,180.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+598020,2013-04-18,Chennai Super Kings,Delhi Daredevils,170.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+598021,2013-04-19,Kings XI Punjab,Sunrisers Hyderabad,124.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+598022,2013-04-20,Kolkata Knight Riders,Chennai Super Kings,120.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+598023,2013-04-20,Rajasthan Royals,Royal Challengers Bangalore,118.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+598024,2013-04-21,Mumbai Indians,Delhi Daredevils,162.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+598025,2013-04-21,Pune Warriors,Kings XI Punjab,186.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+598026,2013-04-22,Rajasthan Royals,Chennai Super Kings,186.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+598027,2013-04-23,Royal Challengers Bangalore,Pune Warriors,264.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+598028,2013-05-16,Kings XI Punjab,Delhi Daredevils,172.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+598029,2013-04-24,Kolkata Knight Riders,Mumbai Indians,160.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+598030,2013-04-25,Sunrisers Hyderabad,Chennai Super Kings,160.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+598031,2013-04-26,Kings XI Punjab,Kolkata Knight Riders,150.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+598032,2013-04-27,Sunrisers Hyderabad,Rajasthan Royals,145.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+598033,2013-04-27,Mumbai Indians,Royal Challengers Bangalore,195.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+598034,2013-04-28,Chennai Super Kings,Kolkata Knight Riders,201.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+598035,2013-04-28,Delhi Daredevils,Pune Warriors,165.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+598036,2013-04-29,Royal Challengers Bangalore,Rajasthan Royals,172.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+598037,2013-04-29,Mumbai Indians,Kings XI Punjab,175.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+598038,2013-04-30,Chennai Super Kings,Pune Warriors,165.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+598039,2013-05-01,Mumbai Indians,Sunrisers Hyderabad,130.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+598040,2013-05-01,Kolkata Knight Riders,Delhi Daredevils,137.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+598041,2013-05-02,Chennai Super Kings,Kings XI Punjab,187.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+598042,2013-05-02,Royal Challengers Bangalore,Pune Warriors,188.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+598043,2013-05-03,Rajasthan Royals,Kolkata Knight Riders,133.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+598044,2013-05-04,Delhi Daredevils,Sunrisers Hyderabad,81.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+598045,2013-05-14,Royal Challengers Bangalore,Kings XI Punjab,175.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+598046,2013-05-05,Mumbai Indians,Chennai Super Kings,140.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+598047,2013-05-05,Pune Warriors,Rajasthan Royals,179.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+598048,2013-04-09,Sunrisers Hyderabad,Royal Challengers Bangalore,162.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+598049,2013-05-07,Delhi Daredevils,Rajasthan Royals,155.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+598050,2013-05-07,Mumbai Indians,Kolkata Knight Riders,171.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+598051,2013-05-08,Chennai Super Kings,Sunrisers Hyderabad,224.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+598052,2013-05-09,Kings XI Punjab,Rajasthan Royals,146.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+598053,2013-05-09,Kolkata Knight Riders,Pune Warriors,153.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+598054,2013-05-10,Royal Challengers Bangalore,Delhi Daredevils,184.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+598055,2013-05-11,Pune Warriors,Mumbai Indians,113.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+598056,2013-05-11,Sunrisers Hyderabad,Kings XI Punjab,151.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+598057,2013-05-12,Royal Challengers Bangalore,Kolkata Knight Riders,116.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+598058,2013-05-12,Chennai Super Kings,Rajasthan Royals,142.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+598059,2013-04-23,Delhi Daredevils,Kings XI Punjab,121.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+598060,2013-05-13,Sunrisers Hyderabad,Mumbai Indians,179.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+598061,2013-05-15,Pune Warriors,Kolkata Knight Riders,171.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+598062,2013-05-14,Chennai Super Kings,Delhi Daredevils,169.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+598063,2013-05-15,Mumbai Indians,Rajasthan Royals,167.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+598064,2013-05-06,Royal Challengers Bangalore,Kings XI Punjab,191.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+598065,2013-05-17,Sunrisers Hyderabad,Rajasthan Royals,137.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+598066,2013-05-18,Kings XI Punjab,Mumbai Indians,184.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+598067,2013-05-19,Pune Warriors,Delhi Daredevils,173.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+598068,2013-05-18,Royal Challengers Bangalore,Chennai Super Kings,107.0,8.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+598069,2013-05-19,Kolkata Knight Riders,Sunrisers Hyderabad,131.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+598070,2013-05-21,Chennai Super Kings,Mumbai Indians,193.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+598071,2013-05-22,Sunrisers Hyderabad,Rajasthan Royals,133.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+598072,2013-05-24,Rajasthan Royals,Mumbai Indians,166.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+598073,2013-05-26,Mumbai Indians,Chennai Super Kings,149.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+729279,2014-04-16,Kolkata Knight Riders,Mumbai Indians,164.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+729281,2014-04-17,Delhi Daredevils,Royal Challengers Bangalore,146.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+729283,2014-04-18,Chennai Super Kings,Kings XI Punjab,206.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+729285,2014-04-18,Sunrisers Hyderabad,Rajasthan Royals,134.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+729287,2014-04-19,Mumbai Indians,Royal Challengers Bangalore,116.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+729289,2014-04-19,Kolkata Knight Riders,Delhi Daredevils,167.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+729291,2014-04-20,Rajasthan Royals,Kings XI Punjab,192.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+729293,2014-04-21,Chennai Super Kings,Delhi Daredevils,178.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+729295,2014-04-22,Kings XI Punjab,Sunrisers Hyderabad,194.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+729297,2014-04-23,Chennai Super Kings,Rajasthan Royals,141.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+729299,2014-04-24,Kolkata Knight Riders,Royal Challengers Bangalore,151.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+729301,2014-04-25,Sunrisers Hyderabad,Delhi Daredevils,185.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+729303,2014-04-25,Mumbai Indians,Chennai Super Kings,142.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+729305,2014-04-26,Royal Challengers Bangalore,Rajasthan Royals,71.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+729307,2014-04-26,Kings XI Punjab,Kolkata Knight Riders,133.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+729309,2014-04-27,Mumbai Indians,Delhi Daredevils,126.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+729311,2014-04-27,Sunrisers Hyderabad,Chennai Super Kings,146.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+729313,2014-04-28,Royal Challengers Bangalore,Kings XI Punjab,125.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+729315,2014-04-29,Rajasthan Royals,Kolkata Knight Riders,153.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+729317,2014-04-30,Sunrisers Hyderabad,Mumbai Indians,173.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+733971,2014-05-02,Chennai Super Kings,Kolkata Knight Riders,149.0,17.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+733973,2014-05-03,Kings XI Punjab,Mumbai Indians,169.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+733975,2014-05-03,Delhi Daredevils,Rajasthan Royals,153.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+733977,2014-05-04,Sunrisers Hyderabad,Royal Challengers Bangalore,156.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+733979,2014-05-05,Rajasthan Royals,Kolkata Knight Riders,171.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+733981,2014-05-05,Delhi Daredevils,Chennai Super Kings,179.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+733983,2014-05-06,Mumbai Indians,Royal Challengers Bangalore,188.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+733985,2014-05-07,Delhi Daredevils,Kolkata Knight Riders,161.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+733987,2014-05-07,Kings XI Punjab,Chennai Super Kings,232.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+733989,2014-05-08,Sunrisers Hyderabad,Rajasthan Royals,135.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+733991,2014-05-09,Kings XI Punjab,Royal Challengers Bangalore,199.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+733993,2014-05-10,Delhi Daredevils,Sunrisers Hyderabad,43.0,5.0,D/L,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+733995,2014-05-10,Mumbai Indians,Chennai Super Kings,158.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+733997,2014-05-11,Kings XI Punjab,Kolkata Knight Riders,150.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+733999,2014-05-11,Royal Challengers Bangalore,Rajasthan Royals,191.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+734001,2014-05-12,Sunrisers Hyderabad,Mumbai Indians,158.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+734003,2014-05-13,Rajasthan Royals,Chennai Super Kings,149.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+734005,2014-05-13,Royal Challengers Bangalore,Delhi Daredevils,187.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+734007,2014-05-14,Sunrisers Hyderabad,Kings XI Punjab,206.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+734009,2014-05-14,Mumbai Indians,Kolkata Knight Riders,142.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+734011,2014-05-15,Rajasthan Royals,Delhi Daredevils,202.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+734013,2014-05-18,Chennai Super Kings,Royal Challengers Bangalore,139.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+734015,2014-05-18,Sunrisers Hyderabad,Kolkata Knight Riders,143.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+734017,2014-05-19,Mumbai Indians,Rajasthan Royals,179.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+734019,2014-05-19,Delhi Daredevils,Kings XI Punjab,165.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+734021,2014-05-20,Royal Challengers Bangalore,Sunrisers Hyderabad,161.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+734023,2014-05-20,Chennai Super Kings,Kolkata Knight Riders,155.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+734025,2014-05-21,Kings XI Punjab,Mumbai Indians,157.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+734027,2014-05-22,Kolkata Knight Riders,Royal Challengers Bangalore,196.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+734029,2014-05-22,Chennai Super Kings,Sunrisers Hyderabad,186.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+734031,2014-05-23,Mumbai Indians,Delhi Daredevils,174.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+734033,2014-05-23,Kings XI Punjab,Rajasthan Royals,180.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+734035,2014-05-24,Royal Challengers Bangalore,Chennai Super Kings,155.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+734037,2014-05-24,Sunrisers Hyderabad,Kolkata Knight Riders,161.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+734039,2014-05-25,Delhi Daredevils,Kings XI Punjab,116.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+734041,2014-05-25,Rajasthan Royals,Mumbai Indians,190.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+734043,2014-05-27,Kolkata Knight Riders,Kings XI Punjab,164.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+734045,2014-05-28,Mumbai Indians,Chennai Super Kings,174.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+734047,2014-05-30,Kings XI Punjab,Chennai Super Kings,227.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+734049,2014-06-01,Kings XI Punjab,Kolkata Knight Riders,200.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+829705,2015-04-08,Mumbai Indians,Kolkata Knight Riders,169.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+829707,2015-04-09,Chennai Super Kings,Delhi Daredevils,151.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+829709,2015-04-10,Rajasthan Royals,Kings XI Punjab,163.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+829711,2015-04-11,Chennai Super Kings,Sunrisers Hyderabad,210.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+829713,2015-04-11,Kolkata Knight Riders,Royal Challengers Bangalore,178.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+829715,2015-04-12,Delhi Daredevils,Rajasthan Royals,185.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+829717,2015-04-12,Kings XI Punjab,Mumbai Indians,178.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+829719,2015-04-13,Royal Challengers Bangalore,Sunrisers Hyderabad,167.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+829721,2015-04-14,Mumbai Indians,Rajasthan Royals,165.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+829723,2015-04-30,Chennai Super Kings,Kolkata Knight Riders,166.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+829725,2015-04-15,Kings XI Punjab,Delhi Daredevils,166.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+829727,2015-04-16,Sunrisers Hyderabad,Rajasthan Royals,128.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+829729,2015-04-17,Mumbai Indians,Chennai Super Kings,184.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+829731,2015-04-18,Delhi Daredevils,Sunrisers Hyderabad,168.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+829733,2015-04-18,Kings XI Punjab,Kolkata Knight Riders,156.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+829735,2015-04-19,Chennai Super Kings,Rajasthan Royals,157.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+829737,2015-04-19,Mumbai Indians,Royal Challengers Bangalore,210.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+829739,2015-04-20,Delhi Daredevils,Kolkata Knight Riders,147.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+829741,2015-04-21,Rajasthan Royals,Kings XI Punjab,192.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+829743,2015-04-22,Sunrisers Hyderabad,Kolkata Knight Riders,118.0,12.0,D/L,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+829745,2015-04-22,Chennai Super Kings,Royal Challengers Bangalore,182.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+829747,2015-04-23,Delhi Daredevils,Mumbai Indians,191.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+829749,2015-04-24,Rajasthan Royals,Royal Challengers Bangalore,131.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+829751,2015-04-25,Mumbai Indians,Sunrisers Hyderabad,158.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+829753,2015-04-25,Chennai Super Kings,Kings XI Punjab,193.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+829757,2015-04-26,Delhi Daredevils,Royal Challengers Bangalore,96.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+829759,2015-04-27,Sunrisers Hyderabad,Kings XI Punjab,151.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+829761,2015-05-07,Kolkata Knight Riders,Delhi Daredevils,172.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+829763,2015-04-29,Royal Challengers Bangalore,,,,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+829765,2015-04-28,Chennai Super Kings,Kolkata Knight Riders,135.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+829767,2015-05-01,Kings XI Punjab,Delhi Daredevils,119.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+829769,2015-05-01,Mumbai Indians,Rajasthan Royals,188.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+829771,2015-05-02,Kolkata Knight Riders,Royal Challengers Bangalore,112.0,10.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+829773,2015-05-02,Sunrisers Hyderabad,Chennai Super Kings,193.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+829775,2015-05-03,Mumbai Indians,Kings XI Punjab,173.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+829777,2015-05-03,Rajasthan Royals,Delhi Daredevils,190.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+829779,2015-05-04,Chennai Super Kings,Royal Challengers Bangalore,149.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+829781,2015-05-04,Kolkata Knight Riders,Sunrisers Hyderabad,168.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+829783,2015-05-05,Delhi Daredevils,Mumbai Indians,153.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+829785,2015-05-06,Royal Challengers Bangalore,Kings XI Punjab,227.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+829787,2015-05-07,Sunrisers Hyderabad,Rajasthan Royals,202.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+829789,2015-05-08,Chennai Super Kings,Mumbai Indians,159.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+829791,2015-05-09,Kings XI Punjab,Kolkata Knight Riders,184.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+829793,2015-05-09,Sunrisers Hyderabad,Delhi Daredevils,164.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+829795,2015-05-10,Royal Challengers Bangalore,Mumbai Indians,236.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+829797,2015-05-10,Chennai Super Kings,Rajasthan Royals,158.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+829799,2015-05-11,Sunrisers Hyderabad,Kings XI Punjab,186.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+829801,2015-05-12,Chennai Super Kings,Delhi Daredevils,120.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+829803,2015-05-13,Kings XI Punjab,Royal Challengers Bangalore,107.0,10.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+829805,2015-05-14,Mumbai Indians,Kolkata Knight Riders,172.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+829807,2015-05-15,Sunrisers Hyderabad,Royal Challengers Bangalore,81.0,6.0,D/L,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+829809,2015-05-16,Kings XI Punjab,Chennai Super Kings,131.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+829811,2015-05-16,Rajasthan Royals,Kolkata Knight Riders,200.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+829813,2015-05-17,Delhi Daredevils,Royal Challengers Bangalore,188.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+829815,2015-05-17,Sunrisers Hyderabad,Mumbai Indians,114.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+829817,2015-05-19,Mumbai Indians,Chennai Super Kings,188.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+829819,2015-05-20,Royal Challengers Bangalore,Rajasthan Royals,181.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+829821,2015-05-22,Royal Challengers Bangalore,Chennai Super Kings,140.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+829823,2015-05-24,Mumbai Indians,Chennai Super Kings,203.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+980901,2016-04-09,Mumbai Indians,Rising Pune Supergiants,122.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+980903,2016-04-10,Delhi Daredevils,Kolkata Knight Riders,99.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+980905,2016-04-11,Kings XI Punjab,Gujarat Lions,162.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+980907,2016-04-12,Royal Challengers Bangalore,Sunrisers Hyderabad,228.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+980909,2016-04-13,Kolkata Knight Riders,Mumbai Indians,188.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+980911,2016-04-14,Rising Pune Supergiants,Gujarat Lions,164.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+980913,2016-04-15,Kings XI Punjab,Delhi Daredevils,112.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+980915,2016-04-16,Sunrisers Hyderabad,Kolkata Knight Riders,143.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+980917,2016-04-16,Mumbai Indians,Gujarat Lions,144.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+980919,2016-04-17,Rising Pune Supergiants,Kings XI Punjab,153.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+980921,2016-04-17,Royal Challengers Bangalore,Delhi Daredevils,192.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+980923,2016-04-18,Mumbai Indians,Sunrisers Hyderabad,143.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+980925,2016-04-19,Kings XI Punjab,Kolkata Knight Riders,139.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+980927,2016-04-20,Royal Challengers Bangalore,Mumbai Indians,171.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+980929,2016-04-21,Gujarat Lions,Sunrisers Hyderabad,136.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+980931,2016-04-22,Royal Challengers Bangalore,Rising Pune Supergiants,186.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+980933,2016-04-23,Delhi Daredevils,Mumbai Indians,165.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+980935,2016-04-23,Kings XI Punjab,Sunrisers Hyderabad,144.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+980937,2016-04-24,Royal Challengers Bangalore,Gujarat Lions,181.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+980939,2016-04-24,Rising Pune Supergiants,Kolkata Knight Riders,161.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+980941,2016-04-25,Mumbai Indians,Kings XI Punjab,190.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+980943,2016-04-26,Sunrisers Hyderabad,Rising Pune Supergiants,61.0,11.0,D/L,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+980945,2016-04-27,Gujarat Lions,Delhi Daredevils,173.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+980947,2016-04-28,Kolkata Knight Riders,Mumbai Indians,175.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+980949,2016-04-29,Rising Pune Supergiants,Gujarat Lions,196.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+980951,2016-04-30,Delhi Daredevils,Kolkata Knight Riders,187.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+980953,2016-04-30,Sunrisers Hyderabad,Royal Challengers Bangalore,195.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+980955,2016-05-01,Kings XI Punjab,Gujarat Lions,155.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+980957,2016-05-01,Rising Pune Supergiants,Mumbai Indians,160.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+980959,2016-05-02,Royal Challengers Bangalore,Kolkata Knight Riders,186.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+980961,2016-05-03,Gujarat Lions,Delhi Daredevils,150.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+980963,2016-05-04,Kolkata Knight Riders,Kings XI Punjab,165.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+980965,2016-05-05,Delhi Daredevils,Rising Pune Supergiants,163.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+980967,2016-05-06,Gujarat Lions,Sunrisers Hyderabad,127.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+980969,2016-05-07,Rising Pune Supergiants,Royal Challengers Bangalore,192.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+980971,2016-05-07,Kings XI Punjab,Delhi Daredevils,182.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+980973,2016-05-08,Sunrisers Hyderabad,Mumbai Indians,178.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+980975,2016-05-08,Kolkata Knight Riders,Gujarat Lions,159.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+980977,2016-05-09,Royal Challengers Bangalore,Kings XI Punjab,176.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+980979,2016-05-10,Sunrisers Hyderabad,Rising Pune Supergiants,138.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+980981,2016-05-11,Royal Challengers Bangalore,Mumbai Indians,152.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+980983,2016-05-12,Sunrisers Hyderabad,Delhi Daredevils,147.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+980985,2016-05-13,Mumbai Indians,Kings XI Punjab,125.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+980987,2016-05-14,Royal Challengers Bangalore,Gujarat Lions,249.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+980989,2016-05-14,Rising Pune Supergiants,Kolkata Knight Riders,66.0,9.0,D/L,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+980991,2016-05-15,Kings XI Punjab,Sunrisers Hyderabad,180.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+980993,2016-05-15,Mumbai Indians,Delhi Daredevils,207.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+980995,2016-05-16,Kolkata Knight Riders,Royal Challengers Bangalore,184.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+980997,2016-05-17,Delhi Daredevils,Rising Pune Supergiants,58.0,11.0,D/L,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+980999,2016-05-18,Royal Challengers Bangalore,Kings XI Punjab,203.0,14.0,D/L,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+981001,2016-05-19,Kolkata Knight Riders,Gujarat Lions,125.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+981003,2016-05-20,Sunrisers Hyderabad,Delhi Daredevils,159.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+981005,2016-05-21,Kings XI Punjab,Rising Pune Supergiants,173.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+981007,2016-05-21,Mumbai Indians,Gujarat Lions,173.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+981009,2016-05-22,Kolkata Knight Riders,Sunrisers Hyderabad,172.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+981011,2016-05-22,Delhi Daredevils,Royal Challengers Bangalore,139.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+981013,2016-05-24,Gujarat Lions,Royal Challengers Bangalore,159.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+981015,2016-05-25,Sunrisers Hyderabad,Kolkata Knight Riders,163.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+981017,2016-05-27,Gujarat Lions,Sunrisers Hyderabad,163.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+981019,2016-05-29,Sunrisers Hyderabad,Royal Challengers Bangalore,209.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1082591,2017-04-05,Sunrisers Hyderabad,Royal Challengers Bangalore,208.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1082592,2017-04-06,Mumbai Indians,Rising Pune Supergiant,185.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1082593,2017-04-07,Gujarat Lions,Kolkata Knight Riders,184.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1082594,2017-04-08,Rising Pune Supergiant,Kings XI Punjab,164.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1082595,2017-04-08,Royal Challengers Bangalore,Delhi Daredevils,158.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1082596,2017-04-09,Gujarat Lions,Sunrisers Hyderabad,136.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1082597,2017-04-09,Kolkata Knight Riders,Mumbai Indians,179.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1082598,2017-04-10,Royal Challengers Bangalore,Kings XI Punjab,149.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1082599,2017-04-11,Delhi Daredevils,Rising Pune Supergiant,206.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1082600,2017-04-12,Sunrisers Hyderabad,Mumbai Indians,159.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1082601,2017-04-13,Kings XI Punjab,Kolkata Knight Riders,171.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1082602,2017-04-14,Royal Challengers Bangalore,Mumbai Indians,143.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1082603,2017-04-14,Rising Pune Supergiant,Gujarat Lions,172.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1082604,2017-04-15,Kolkata Knight Riders,Sunrisers Hyderabad,173.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1082605,2017-04-15,Delhi Daredevils,Kings XI Punjab,189.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1082606,2017-04-16,Gujarat Lions,Mumbai Indians,177.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1082607,2017-04-16,Rising Pune Supergiant,Royal Challengers Bangalore,162.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1082608,2017-04-17,Delhi Daredevils,Kolkata Knight Riders,169.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1082609,2017-04-17,Sunrisers Hyderabad,Kings XI Punjab,160.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1082610,2017-04-18,Royal Challengers Bangalore,Gujarat Lions,214.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1082611,2017-04-19,Sunrisers Hyderabad,Delhi Daredevils,192.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1082612,2017-04-20,Kings XI Punjab,Mumbai Indians,199.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1082613,2017-04-21,Kolkata Knight Riders,Gujarat Lions,188.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1082614,2017-04-22,Mumbai Indians,Delhi Daredevils,143.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1082615,2017-04-22,Sunrisers Hyderabad,Rising Pune Supergiant,177.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1082616,2017-04-23,Kings XI Punjab,Gujarat Lions,189.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1082617,2017-04-23,Kolkata Knight Riders,Royal Challengers Bangalore,132.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1082618,2017-04-24,Rising Pune Supergiant,Mumbai Indians,161.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1082620,2017-04-26,Rising Pune Supergiant,Kolkata Knight Riders,183.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1082621,2017-04-27,Royal Challengers Bangalore,Gujarat Lions,135.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1082622,2017-04-28,Delhi Daredevils,Kolkata Knight Riders,161.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1082623,2017-04-28,Sunrisers Hyderabad,Kings XI Punjab,208.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1082624,2017-04-29,Rising Pune Supergiant,Royal Challengers Bangalore,158.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1082625,2017-04-29,Gujarat Lions,Mumbai Indians,154.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1082626,2017-04-30,Delhi Daredevils,Kings XI Punjab,68.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1082627,2017-04-30,Sunrisers Hyderabad,Kolkata Knight Riders,210.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1082628,2017-05-01,Royal Challengers Bangalore,Mumbai Indians,163.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1082629,2017-05-01,Gujarat Lions,Rising Pune Supergiant,162.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1082630,2017-05-02,Sunrisers Hyderabad,Delhi Daredevils,186.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1082631,2017-05-03,Kolkata Knight Riders,Rising Pune Supergiant,156.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1082632,2017-05-04,Gujarat Lions,Delhi Daredevils,209.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1082633,2017-05-05,Kings XI Punjab,Royal Challengers Bangalore,139.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1082634,2017-05-06,Rising Pune Supergiant,Sunrisers Hyderabad,149.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1082635,2017-05-06,Mumbai Indians,Delhi Daredevils,213.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1082636,2017-05-07,Royal Challengers Bangalore,Kolkata Knight Riders,159.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1082637,2017-05-07,Kings XI Punjab,Gujarat Lions,190.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1082638,2017-05-08,Mumbai Indians,Sunrisers Hyderabad,139.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1082639,2017-05-09,Kings XI Punjab,Kolkata Knight Riders,168.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1082640,2017-05-10,Gujarat Lions,Delhi Daredevils,196.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1082641,2017-05-11,Kings XI Punjab,Mumbai Indians,231.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1082642,2017-05-12,Delhi Daredevils,Rising Pune Supergiant,169.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1082643,2017-05-13,Gujarat Lions,Sunrisers Hyderabad,155.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1082644,2017-05-13,Mumbai Indians,Kolkata Knight Riders,174.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1082645,2017-05-14,Kings XI Punjab,Rising Pune Supergiant,74.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1082646,2017-05-14,Royal Challengers Bangalore,Delhi Daredevils,162.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1082647,2017-05-16,Rising Pune Supergiant,Mumbai Indians,163.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1082648,2017-05-17,Sunrisers Hyderabad,Kolkata Knight Riders,48.0,6.0,D/L,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1082649,2017-05-19,Kolkata Knight Riders,Mumbai Indians,108.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1082650,2017-05-21,Mumbai Indians,Rising Pune Supergiant,130.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1136561,2018-04-07,Mumbai Indians,Chennai Super Kings,166.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1136562,2018-04-08,Delhi Daredevils,Kings XI Punjab,167.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1136563,2018-04-08,Royal Challengers Bangalore,Kolkata Knight Riders,177.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1136564,2018-04-09,Rajasthan Royals,Sunrisers Hyderabad,126.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1136565,2018-04-10,Kolkata Knight Riders,Chennai Super Kings,203.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1136566,2018-04-11,Rajasthan Royals,Delhi Daredevils,71.0,6.0,D/L,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1136567,2018-04-12,Mumbai Indians,Sunrisers Hyderabad,148.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1136568,2018-04-13,Kings XI Punjab,Royal Challengers Bangalore,156.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1136569,2018-04-14,Mumbai Indians,Delhi Daredevils,195.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1136570,2018-04-14,Kolkata Knight Riders,Sunrisers Hyderabad,139.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1136571,2018-04-15,Rajasthan Royals,Royal Challengers Bangalore,218.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1136572,2018-04-15,Kings XI Punjab,Chennai Super Kings,198.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1136573,2018-04-16,Kolkata Knight Riders,Delhi Daredevils,201.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1136574,2018-04-17,Mumbai Indians,Royal Challengers Bangalore,214.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1136575,2018-04-18,Rajasthan Royals,Kolkata Knight Riders,161.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1136576,2018-04-19,Kings XI Punjab,Sunrisers Hyderabad,194.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1136577,2018-04-20,Chennai Super Kings,Rajasthan Royals,205.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1136578,2018-04-21,Kolkata Knight Riders,Kings XI Punjab,125.0,13.0,D/L,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1136579,2018-04-21,Delhi Daredevils,Royal Challengers Bangalore,175.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1136580,2018-04-22,Chennai Super Kings,Sunrisers Hyderabad,183.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1136581,2018-04-22,Mumbai Indians,Rajasthan Royals,168.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1136582,2018-04-23,Kings XI Punjab,Delhi Daredevils,144.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1136583,2018-04-24,Sunrisers Hyderabad,Mumbai Indians,119.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1136584,2018-04-25,Royal Challengers Bangalore,Chennai Super Kings,206.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1136585,2018-04-26,Sunrisers Hyderabad,Kings XI Punjab,133.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1136586,2018-04-27,Delhi Daredevils,Kolkata Knight Riders,220.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1136587,2018-04-28,Chennai Super Kings,Mumbai Indians,170.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1136588,2018-04-29,Sunrisers Hyderabad,Rajasthan Royals,152.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1136589,2018-04-29,Royal Challengers Bangalore,Kolkata Knight Riders,176.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1136590,2018-04-30,Chennai Super Kings,Delhi Daredevils,212.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1136591,2018-05-01,Royal Challengers Bangalore,Mumbai Indians,168.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1136592,2018-05-02,Delhi Daredevils,Rajasthan Royals,151.0,12.0,D/L,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1136593,2018-05-03,Chennai Super Kings,Kolkata Knight Riders,178.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1136594,2018-05-04,Kings XI Punjab,Mumbai Indians,175.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1136595,2018-05-05,Royal Challengers Bangalore,Chennai Super Kings,128.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1136596,2018-05-05,Delhi Daredevils,Sunrisers Hyderabad,164.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1136597,2018-05-06,Mumbai Indians,Kolkata Knight Riders,182.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1136598,2018-05-06,Rajasthan Royals,Kings XI Punjab,153.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1136599,2018-05-07,Sunrisers Hyderabad,Royal Challengers Bangalore,147.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1136600,2018-05-08,Rajasthan Royals,Kings XI Punjab,159.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1136601,2018-05-09,Mumbai Indians,Kolkata Knight Riders,211.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1136602,2018-05-10,Delhi Daredevils,Sunrisers Hyderabad,188.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1136603,2018-05-11,Chennai Super Kings,Rajasthan Royals,177.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1136604,2018-05-12,Kolkata Knight Riders,Kings XI Punjab,246.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1136605,2018-05-12,Delhi Daredevils,Royal Challengers Bangalore,182.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1136606,2018-05-13,Sunrisers Hyderabad,Chennai Super Kings,180.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1136607,2018-05-13,Mumbai Indians,Rajasthan Royals,169.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1136608,2018-05-14,Kings XI Punjab,Royal Challengers Bangalore,89.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1136609,2018-05-15,Rajasthan Royals,Kolkata Knight Riders,143.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1136610,2018-05-16,Mumbai Indians,Kings XI Punjab,187.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1136611,2018-05-17,Royal Challengers Bangalore,Sunrisers Hyderabad,219.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1136612,2018-05-18,Delhi Daredevils,Chennai Super Kings,163.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1136613,2018-05-19,Rajasthan Royals,Royal Challengers Bangalore,165.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1136614,2018-05-19,Sunrisers Hyderabad,Kolkata Knight Riders,173.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1136615,2018-05-20,Delhi Daredevils,Mumbai Indians,175.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1136616,2018-05-20,Kings XI Punjab,Chennai Super Kings,154.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1136617,2018-05-22,Sunrisers Hyderabad,Chennai Super Kings,140.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1136618,2018-05-23,Kolkata Knight Riders,Rajasthan Royals,170.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1136619,2018-05-25,Sunrisers Hyderabad,Kolkata Knight Riders,175.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1136620,2018-05-27,Sunrisers Hyderabad,Chennai Super Kings,179.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1175356,2019-03-23,Royal Challengers Bangalore,Chennai Super Kings,71.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1175357,2019-03-24,Sunrisers Hyderabad,Kolkata Knight Riders,182.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1175358,2019-03-24,Delhi Capitals,Mumbai Indians,214.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1175359,2019-03-25,Kings XI Punjab,Rajasthan Royals,185.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1175360,2019-03-26,Delhi Capitals,Chennai Super Kings,148.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1175361,2019-03-27,Kolkata Knight Riders,Kings XI Punjab,219.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1175362,2019-03-28,Mumbai Indians,Royal Challengers Bangalore,188.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1175363,2019-03-29,Rajasthan Royals,Sunrisers Hyderabad,199.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1175364,2019-03-30,Mumbai Indians,Kings XI Punjab,177.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1175365,2019-03-30,Kolkata Knight Riders,Delhi Capitals,186.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1175366,2019-03-31,Sunrisers Hyderabad,Royal Challengers Bangalore,232.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1175367,2019-03-31,Chennai Super Kings,Rajasthan Royals,176.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1175368,2019-04-01,Kings XI Punjab,Delhi Capitals,167.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1175369,2019-04-02,Royal Challengers Bangalore,Rajasthan Royals,159.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1175370,2019-04-03,Mumbai Indians,Chennai Super Kings,171.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1175371,2019-04-04,Delhi Capitals,Sunrisers Hyderabad,130.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1175372,2019-04-05,Royal Challengers Bangalore,Kolkata Knight Riders,206.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1178393,2019-04-06,Chennai Super Kings,Kings XI Punjab,161.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1178394,2019-04-06,Mumbai Indians,Sunrisers Hyderabad,137.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1178395,2019-04-07,Royal Challengers Bangalore,Delhi Capitals,150.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1178396,2019-04-07,Rajasthan Royals,Kolkata Knight Riders,140.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1178397,2019-04-08,Sunrisers Hyderabad,Kings XI Punjab,151.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1178398,2019-04-09,Kolkata Knight Riders,Chennai Super Kings,109.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1178399,2019-04-10,Kings XI Punjab,Mumbai Indians,198.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1178400,2019-04-11,Rajasthan Royals,Chennai Super Kings,152.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1178401,2019-04-12,Kolkata Knight Riders,Delhi Capitals,179.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1178402,2019-04-13,Mumbai Indians,Rajasthan Royals,188.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1178403,2019-04-13,Kings XI Punjab,Royal Challengers Bangalore,174.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1178404,2019-04-14,Kolkata Knight Riders,Chennai Super Kings,162.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1178405,2019-04-14,Delhi Capitals,Sunrisers Hyderabad,156.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1178406,2019-04-15,Royal Challengers Bangalore,Mumbai Indians,172.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1178407,2019-04-16,Kings XI Punjab,Rajasthan Royals,183.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1178408,2019-04-17,Chennai Super Kings,Sunrisers Hyderabad,133.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1178409,2019-04-18,Mumbai Indians,Delhi Capitals,169.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1178410,2019-04-19,Royal Challengers Bangalore,Kolkata Knight Riders,214.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1178411,2019-04-20,Mumbai Indians,Rajasthan Royals,162.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1178412,2019-04-20,Kings XI Punjab,Delhi Capitals,164.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1178413,2019-04-21,Kolkata Knight Riders,Sunrisers Hyderabad,160.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1178414,2019-04-21,Royal Challengers Bangalore,Chennai Super Kings,162.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1178415,2019-04-22,Rajasthan Royals,Delhi Capitals,192.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1178416,2019-04-23,Sunrisers Hyderabad,Chennai Super Kings,176.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1178417,2019-04-24,Royal Challengers Bangalore,Kings XI Punjab,203.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1178418,2019-04-25,Kolkata Knight Riders,Rajasthan Royals,176.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1178419,2019-04-26,Mumbai Indians,Chennai Super Kings,156.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1178420,2019-04-27,Sunrisers Hyderabad,Rajasthan Royals,161.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1178421,2019-04-28,Delhi Capitals,Royal Challengers Bangalore,188.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1178422,2019-04-28,Kolkata Knight Riders,Mumbai Indians,233.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1178423,2019-04-29,Sunrisers Hyderabad,Kings XI Punjab,213.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1178424,2019-04-30,Royal Challengers Bangalore,Rajasthan Royals,63.0,5.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1178425,2019-05-01,Chennai Super Kings,Delhi Capitals,180.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1178426,2019-05-02,Mumbai Indians,Sunrisers Hyderabad,163.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1178427,2019-05-03,Kings XI Punjab,Kolkata Knight Riders,184.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1178428,2019-05-04,Rajasthan Royals,Delhi Capitals,116.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1178429,2019-05-04,Sunrisers Hyderabad,Royal Challengers Bangalore,176.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1178430,2019-05-05,Chennai Super Kings,Kings XI Punjab,171.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1178431,2019-05-05,Kolkata Knight Riders,Mumbai Indians,134.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1181764,2019-05-07,Chennai Super Kings,Mumbai Indians,132.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1181766,2019-05-08,Sunrisers Hyderabad,Delhi Capitals,163.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1181767,2019-05-10,Delhi Capitals,Chennai Super Kings,148.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1181768,2019-05-12,Mumbai Indians,Chennai Super Kings,150.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1216492,2020-09-19,Mumbai Indians,Chennai Super Kings,163.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1216493,2020-09-20,Delhi Capitals,Kings XI Punjab,158.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1216494,2020-10-21,Kolkata Knight Riders,Royal Challengers Bangalore,85.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1216495,2020-11-03,Mumbai Indians,Sunrisers Hyderabad,150.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1216496,2020-09-22,Rajasthan Royals,Chennai Super Kings,217.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1216497,2020-10-24,Kolkata Knight Riders,Delhi Capitals,195.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1216498,2020-10-24,Kings XI Punjab,Sunrisers Hyderabad,127.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1216499,2020-10-28,Royal Challengers Bangalore,Mumbai Indians,165.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1216500,2020-10-09,Delhi Capitals,Rajasthan Royals,185.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1216501,2020-10-07,Kolkata Knight Riders,Chennai Super Kings,168.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1216502,2020-10-31,Royal Challengers Bangalore,Sunrisers Hyderabad,121.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1216503,2020-10-01,Mumbai Indians,Kings XI Punjab,192.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1216504,2020-09-30,Kolkata Knight Riders,Rajasthan Royals,175.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1216505,2020-11-02,Royal Challengers Bangalore,Delhi Capitals,153.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1216506,2020-11-01,Kings XI Punjab,Chennai Super Kings,154.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1216507,2020-10-11,Sunrisers Hyderabad,Rajasthan Royals,159.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1216508,2020-09-23,Mumbai Indians,Kolkata Knight Riders,196.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1216509,2020-10-17,Chennai Super Kings,Delhi Capitals,180.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1216510,2020-09-24,Kings XI Punjab,Royal Challengers Bangalore,207.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1216511,2020-10-06,Mumbai Indians,Rajasthan Royals,194.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1216512,2020-10-18,Kolkata Knight Riders,Sunrisers Hyderabad,164.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1216513,2020-10-04,Kings XI Punjab,Chennai Super Kings,179.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1216514,2020-10-03,Rajasthan Royals,Royal Challengers Bangalore,155.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1216515,2020-10-03,Delhi Capitals,Kolkata Knight Riders,229.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1216516,2020-10-02,Sunrisers Hyderabad,Chennai Super Kings,165.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1216517,2020-10-18,Mumbai Indians,Kings XI Punjab,177.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1216518,2020-10-22,Rajasthan Royals,Sunrisers Hyderabad,155.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1216519,2020-10-05,Delhi Capitals,Royal Challengers Bangalore,197.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1216520,2020-10-26,Kolkata Knight Riders,Kings XI Punjab,150.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1216521,2020-10-23,Chennai Super Kings,Mumbai Indians,115.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1216522,2020-10-17,Rajasthan Royals,Royal Challengers Bangalore,178.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1216523,2020-10-10,Kolkata Knight Riders,Kings XI Punjab,165.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1216524,2020-10-27,Sunrisers Hyderabad,Delhi Capitals,220.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1216525,2020-10-10,Royal Challengers Bangalore,Chennai Super Kings,170.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1216526,2020-10-16,Kolkata Knight Riders,Mumbai Indians,149.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1216527,2020-09-27,Kings XI Punjab,Rajasthan Royals,224.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1216528,2020-10-13,Chennai Super Kings,Sunrisers Hyderabad,168.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1216529,2020-10-11,Delhi Capitals,Mumbai Indians,163.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1216530,2020-11-01,Kolkata Knight Riders,Rajasthan Royals,192.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1216531,2020-10-15,Royal Challengers Bangalore,Kings XI Punjab,172.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1216532,2020-09-29,Sunrisers Hyderabad,Delhi Capitals,163.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1216533,2020-10-19,Chennai Super Kings,Rajasthan Royals,126.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1216534,2020-09-21,Royal Challengers Bangalore,Sunrisers Hyderabad,164.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1216535,2020-10-31,Delhi Capitals,Mumbai Indians,111.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1216536,2020-10-29,Kolkata Knight Riders,Chennai Super Kings,173.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1216537,2020-10-30,Kings XI Punjab,Rajasthan Royals,186.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1216538,2020-10-04,Mumbai Indians,Sunrisers Hyderabad,209.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1216539,2020-09-25,Delhi Capitals,Chennai Super Kings,176.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1216540,2020-10-12,Royal Challengers Bangalore,Kolkata Knight Riders,195.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1216541,2020-10-25,Mumbai Indians,Rajasthan Royals,196.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1216542,2020-10-08,Sunrisers Hyderabad,Kings XI Punjab,202.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1216543,2020-10-14,Delhi Capitals,Rajasthan Royals,162.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1216544,2020-10-25,Royal Challengers Bangalore,Chennai Super Kings,146.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1216545,2020-09-26,Sunrisers Hyderabad,Kolkata Knight Riders,143.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1216546,2020-10-20,Delhi Capitals,Kings XI Punjab,165.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1216547,2020-09-28,Royal Challengers Bangalore,Mumbai Indians,202.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1237177,2020-11-05,Mumbai Indians,Delhi Capitals,201.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1237178,2020-11-06,Royal Challengers Bangalore,Sunrisers Hyderabad,132.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1237180,2020-11-08,Delhi Capitals,Sunrisers Hyderabad,190.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1237181,2020-11-10,Delhi Capitals,Mumbai Indians,157.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1254058,2021-04-09,Mumbai Indians,Royal Challengers Bangalore,160.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1254059,2021-04-10,Chennai Super Kings,Delhi Capitals,189.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1254060,2021-04-11,Kolkata Knight Riders,Sunrisers Hyderabad,188.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1254061,2021-04-12,Punjab Kings,Rajasthan Royals,222.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1254062,2021-04-13,Mumbai Indians,Kolkata Knight Riders,153.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1254063,2021-04-14,Royal Challengers Bangalore,Sunrisers Hyderabad,150.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1254064,2021-04-15,Delhi Capitals,Rajasthan Royals,148.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1254065,2021-04-16,Punjab Kings,Chennai Super Kings,107.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1254066,2021-04-17,Mumbai Indians,Sunrisers Hyderabad,151.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1254067,2021-04-18,Royal Challengers Bangalore,Kolkata Knight Riders,205.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1254068,2021-04-18,Punjab Kings,Delhi Capitals,196.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1254069,2021-04-19,Chennai Super Kings,Rajasthan Royals,189.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1254070,2021-04-20,Mumbai Indians,Delhi Capitals,138.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1254071,2021-04-21,Punjab Kings,Sunrisers Hyderabad,121.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1254072,2021-04-21,Chennai Super Kings,Kolkata Knight Riders,221.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1254073,2021-04-22,Rajasthan Royals,Royal Challengers Bangalore,178.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1254074,2021-04-23,Mumbai Indians,Punjab Kings,132.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1254075,2021-04-24,Kolkata Knight Riders,Rajasthan Royals,134.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1254076,2021-04-25,Chennai Super Kings,Royal Challengers Bangalore,192.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1254077,2021-04-25,Delhi Capitals,Sunrisers Hyderabad,160.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1254078,2021-04-26,Punjab Kings,Kolkata Knight Riders,124.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1254079,2021-04-27,Royal Challengers Bangalore,Delhi Capitals,172.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1254080,2021-04-28,Sunrisers Hyderabad,Chennai Super Kings,172.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1254081,2021-04-29,Rajasthan Royals,Mumbai Indians,172.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1254082,2021-04-29,Kolkata Knight Riders,Delhi Capitals,155.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1254083,2021-04-30,Punjab Kings,Royal Challengers Bangalore,180.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1254084,2021-05-01,Chennai Super Kings,Mumbai Indians,219.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1254085,2021-05-02,Rajasthan Royals,Sunrisers Hyderabad,221.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1254086,2021-05-02,Punjab Kings,Delhi Capitals,167.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1254087,2021-09-20,Royal Challengers Bangalore,Kolkata Knight Riders,93.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1254088,2021-10-08,Mumbai Indians,Sunrisers Hyderabad,236.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1254089,2021-10-02,Chennai Super Kings,Rajasthan Royals,190.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1254090,2021-10-03,Royal Challengers Bangalore,Punjab Kings,165.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1254091,2021-09-30,Sunrisers Hyderabad,Chennai Super Kings,135.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1254092,2021-09-28,Delhi Capitals,Kolkata Knight Riders,128.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1254093,2021-10-05,Rajasthan Royals,Mumbai Indians,91.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1254094,2021-10-07,Chennai Super Kings,Punjab Kings,135.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1254095,2021-10-06,Sunrisers Hyderabad,Royal Challengers Bangalore,142.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1254096,2021-09-23,Mumbai Indians,Kolkata Knight Riders,156.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1254097,2021-09-25,Delhi Capitals,Rajasthan Royals,155.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1254098,2021-09-26,Kolkata Knight Riders,Chennai Super Kings,172.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1254099,2021-09-28,Punjab Kings,Mumbai Indians,136.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1254100,2021-09-27,Rajasthan Royals,Sunrisers Hyderabad,165.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1254101,2021-10-08,Delhi Capitals,Royal Challengers Bangalore,165.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1254102,2021-10-01,Kolkata Knight Riders,Punjab Kings,166.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1254103,2021-09-29,Rajasthan Royals,Royal Challengers Bangalore,150.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1254104,2021-09-19,Chennai Super Kings,Mumbai Indians,157.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1254105,2021-09-22,Sunrisers Hyderabad,Delhi Capitals,135.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1254106,2021-10-07,Kolkata Knight Riders,Rajasthan Royals,172.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1254107,2021-09-25,Punjab Kings,Sunrisers Hyderabad,126.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1254108,2021-09-26,Royal Challengers Bangalore,Mumbai Indians,166.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1254109,2021-10-03,Sunrisers Hyderabad,Kolkata Knight Riders,116.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1254110,2021-10-04,Chennai Super Kings,Delhi Capitals,137.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1254111,2021-09-21,Rajasthan Royals,Punjab Kings,186.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1254112,2021-10-02,Mumbai Indians,Delhi Capitals,130.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1254113,2021-09-24,Royal Challengers Bangalore,Chennai Super Kings,157.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1254114,2021-10-10,Delhi Capitals,Chennai Super Kings,173.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1254115,2021-10-11,Royal Challengers Bangalore,Kolkata Knight Riders,139.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1254116,2021-10-13,Delhi Capitals,Kolkata Knight Riders,136.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1254117,2021-10-15,Chennai Super Kings,Kolkata Knight Riders,193.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1304047,2022-03-26,Chennai Super Kings,Kolkata Knight Riders,132.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1304048,2022-03-27,Mumbai Indians,Delhi Capitals,178.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1304049,2022-03-27,Royal Challengers Bangalore,Punjab Kings,206.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1304050,2022-03-28,Lucknow Super Giants,Gujarat Titans,159.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1304051,2022-03-29,Rajasthan Royals,Sunrisers Hyderabad,211.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1304052,2022-03-30,Kolkata Knight Riders,Royal Challengers Bangalore,129.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1304053,2022-03-31,Chennai Super Kings,Lucknow Super Giants,211.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1304054,2022-04-01,Punjab Kings,Kolkata Knight Riders,138.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1304055,2022-04-02,Rajasthan Royals,Mumbai Indians,194.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1304056,2022-04-02,Gujarat Titans,Delhi Capitals,172.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1304057,2022-04-03,Punjab Kings,Chennai Super Kings,181.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1304058,2022-04-04,Lucknow Super Giants,Sunrisers Hyderabad,170.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1304059,2022-04-05,Rajasthan Royals,Royal Challengers Bangalore,170.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1304060,2022-04-06,Mumbai Indians,Kolkata Knight Riders,162.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1304061,2022-04-07,Delhi Capitals,Lucknow Super Giants,150.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1304062,2022-04-08,Punjab Kings,Gujarat Titans,190.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1304063,2022-04-09,Chennai Super Kings,Sunrisers Hyderabad,155.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1304064,2022-04-09,Mumbai Indians,Royal Challengers Bangalore,152.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1304065,2022-04-10,Delhi Capitals,Kolkata Knight Riders,216.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1304066,2022-04-10,Rajasthan Royals,Lucknow Super Giants,166.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1304067,2022-04-11,Gujarat Titans,Sunrisers Hyderabad,163.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1304068,2022-04-12,Chennai Super Kings,Royal Challengers Bangalore,217.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1304069,2022-04-13,Punjab Kings,Mumbai Indians,199.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1304070,2022-04-14,Gujarat Titans,Rajasthan Royals,193.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1304071,2022-04-15,Kolkata Knight Riders,Sunrisers Hyderabad,176.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1304072,2022-04-16,Lucknow Super Giants,Mumbai Indians,200.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1304073,2022-04-16,Royal Challengers Bangalore,Delhi Capitals,190.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1304074,2022-04-17,Punjab Kings,Sunrisers Hyderabad,152.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1304075,2022-04-17,Chennai Super Kings,Gujarat Titans,170.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1304076,2022-04-18,Rajasthan Royals,Kolkata Knight Riders,218.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1304077,2022-04-19,Royal Challengers Bangalore,Lucknow Super Giants,182.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1304078,2022-04-20,Punjab Kings,Delhi Capitals,116.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1304079,2022-04-21,Mumbai Indians,Chennai Super Kings,156.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1304080,2022-04-22,Rajasthan Royals,Delhi Capitals,223.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1304081,2022-04-23,Gujarat Titans,Kolkata Knight Riders,157.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1304082,2022-04-23,Royal Challengers Bangalore,Sunrisers Hyderabad,69.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1304083,2022-04-24,Lucknow Super Giants,Mumbai Indians,169.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1304084,2022-04-25,Punjab Kings,Chennai Super Kings,188.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1304085,2022-04-26,Rajasthan Royals,Royal Challengers Bangalore,145.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1304086,2022-04-27,Sunrisers Hyderabad,Gujarat Titans,196.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1304087,2022-04-28,Kolkata Knight Riders,Delhi Capitals,147.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1304088,2022-04-29,Lucknow Super Giants,Punjab Kings,154.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1304089,2022-04-30,Royal Challengers Bangalore,Gujarat Titans,171.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1304090,2022-04-30,Rajasthan Royals,Mumbai Indians,159.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1304091,2022-05-01,Lucknow Super Giants,Delhi Capitals,196.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1304092,2022-05-01,Chennai Super Kings,Sunrisers Hyderabad,203.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1304093,2022-05-02,Rajasthan Royals,Kolkata Knight Riders,153.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1304094,2022-05-03,Gujarat Titans,Punjab Kings,144.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1304095,2022-05-04,Royal Challengers Bangalore,Chennai Super Kings,174.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1304096,2022-05-05,Delhi Capitals,Sunrisers Hyderabad,208.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1304097,2022-05-06,Mumbai Indians,Gujarat Titans,178.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1304098,2022-05-07,Punjab Kings,Rajasthan Royals,190.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1304099,2022-05-07,Lucknow Super Giants,Kolkata Knight Riders,177.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1304100,2022-05-08,Royal Challengers Bangalore,Sunrisers Hyderabad,193.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1304101,2022-05-08,Chennai Super Kings,Delhi Capitals,209.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1304102,2022-05-09,Kolkata Knight Riders,Mumbai Indians,166.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1304103,2022-05-10,Gujarat Titans,Lucknow Super Giants,145.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1304104,2022-05-11,Rajasthan Royals,Delhi Capitals,161.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1304105,2022-05-12,Chennai Super Kings,Mumbai Indians,98.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1304106,2022-05-13,Punjab Kings,Royal Challengers Bangalore,210.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1304107,2022-05-14,Kolkata Knight Riders,Sunrisers Hyderabad,178.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1304108,2022-05-15,Chennai Super Kings,Gujarat Titans,134.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1304109,2022-05-15,Rajasthan Royals,Lucknow Super Giants,179.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1304110,2022-05-16,Delhi Capitals,Punjab Kings,160.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1304111,2022-05-17,Sunrisers Hyderabad,Mumbai Indians,194.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1304112,2022-05-18,Lucknow Super Giants,Kolkata Knight Riders,211.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1304113,2022-05-19,Gujarat Titans,Royal Challengers Bangalore,169.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1304114,2022-05-20,Chennai Super Kings,Rajasthan Royals,151.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1304115,2022-05-21,Delhi Capitals,Mumbai Indians,160.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1304116,2022-05-22,Sunrisers Hyderabad,Punjab Kings,158.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1312197,2022-05-24,Rajasthan Royals,Gujarat Titans,189.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1312198,2022-05-25,Royal Challengers Bangalore,Lucknow Super Giants,208.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1312199,2022-05-27,Royal Challengers Bangalore,Rajasthan Royals,158.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1312200,2022-05-29,Rajasthan Royals,Gujarat Titans,131.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1359475,2023-03-31,Chennai Super Kings,Gujarat Titans,179.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1359476,2023-04-01,Punjab Kings,Kolkata Knight Riders,154.0,16.0,D/L,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1359477,2023-04-01,Lucknow Super Giants,Delhi Capitals,194.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1359478,2023-04-02,Rajasthan Royals,Sunrisers Hyderabad,204.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1359479,2023-04-02,Mumbai Indians,Royal Challengers Bangalore,172.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1359480,2023-04-03,Chennai Super Kings,Lucknow Super Giants,218.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1359481,2023-04-04,Delhi Capitals,Gujarat Titans,163.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1359482,2023-04-05,Punjab Kings,Rajasthan Royals,198.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1359483,2023-04-06,Kolkata Knight Riders,Royal Challengers Bangalore,205.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1359484,2023-04-07,Sunrisers Hyderabad,Lucknow Super Giants,122.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1359485,2023-04-08,Rajasthan Royals,Delhi Capitals,200.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1359486,2023-04-08,Mumbai Indians,Chennai Super Kings,158.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1359487,2023-04-09,Gujarat Titans,Kolkata Knight Riders,205.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1359488,2023-04-09,Punjab Kings,Sunrisers Hyderabad,144.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1359489,2023-04-10,Royal Challengers Bangalore,Lucknow Super Giants,213.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1359490,2023-04-11,Delhi Capitals,Mumbai Indians,173.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1359491,2023-04-12,Rajasthan Royals,Chennai Super Kings,176.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1359492,2023-04-13,Punjab Kings,Gujarat Titans,154.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1359493,2023-04-14,Sunrisers Hyderabad,Kolkata Knight Riders,229.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1359494,2023-04-15,Royal Challengers Bangalore,Delhi Capitals,175.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1359495,2023-04-15,Lucknow Super Giants,Punjab Kings,160.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1359496,2023-04-16,Kolkata Knight Riders,Mumbai Indians,186.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1359497,2023-04-16,Gujarat Titans,Rajasthan Royals,178.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1359498,2023-04-17,Chennai Super Kings,Royal Challengers Bangalore,227.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1359499,2023-04-18,Mumbai Indians,Sunrisers Hyderabad,193.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1359500,2023-04-19,Lucknow Super Giants,Rajasthan Royals,155.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1359501,2023-04-20,Royal Challengers Bangalore,Punjab Kings,175.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1359502,2023-04-20,Kolkata Knight Riders,Delhi Capitals,128.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1359503,2023-04-21,Sunrisers Hyderabad,Chennai Super Kings,135.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1359504,2023-04-22,Gujarat Titans,Lucknow Super Giants,136.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1359505,2023-04-22,Punjab Kings,Mumbai Indians,215.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1359506,2023-04-23,Royal Challengers Bangalore,Rajasthan Royals,190.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1359507,2023-04-23,Chennai Super Kings,Kolkata Knight Riders,236.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1359508,2023-04-24,Delhi Capitals,Sunrisers Hyderabad,145.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1359509,2023-04-25,Gujarat Titans,Mumbai Indians,208.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1359510,2023-04-26,Kolkata Knight Riders,Royal Challengers Bangalore,201.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1359511,2023-04-27,Rajasthan Royals,Chennai Super Kings,203.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1359512,2023-04-28,Lucknow Super Giants,Punjab Kings,258.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1359513,2023-04-29,Kolkata Knight Riders,Gujarat Titans,180.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1359514,2023-04-29,Sunrisers Hyderabad,Delhi Capitals,198.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1359515,2023-04-30,Chennai Super Kings,Punjab Kings,201.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1359516,2023-04-30,Rajasthan Royals,Mumbai Indians,213.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1359517,2023-05-01,Royal Challengers Bangalore,Lucknow Super Giants,127.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1359518,2023-05-02,Delhi Capitals,Gujarat Titans,131.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1359519,2023-05-03,Lucknow Super Giants,,,,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1359520,2023-05-03,Punjab Kings,Mumbai Indians,215.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1359521,2023-05-04,Kolkata Knight Riders,Sunrisers Hyderabad,172.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1359522,2023-05-05,Rajasthan Royals,Gujarat Titans,119.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1359523,2023-05-06,Mumbai Indians,Chennai Super Kings,140.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1359524,2023-05-06,Royal Challengers Bangalore,Delhi Capitals,182.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1359525,2023-05-07,Gujarat Titans,Lucknow Super Giants,228.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1359526,2023-05-07,Rajasthan Royals,Sunrisers Hyderabad,215.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1359527,2023-05-08,Punjab Kings,Kolkata Knight Riders,180.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1359528,2023-05-09,Royal Challengers Bangalore,Mumbai Indians,200.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1359529,2023-05-10,Chennai Super Kings,Delhi Capitals,168.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1359530,2023-05-11,Kolkata Knight Riders,Rajasthan Royals,150.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1359531,2023-05-12,Mumbai Indians,Gujarat Titans,219.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1359532,2023-05-13,Sunrisers Hyderabad,Lucknow Super Giants,183.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1359533,2023-05-13,Punjab Kings,Delhi Capitals,168.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1359534,2023-05-14,Royal Challengers Bangalore,Rajasthan Royals,172.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1359535,2023-05-14,Chennai Super Kings,Kolkata Knight Riders,145.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1359536,2023-05-15,Gujarat Titans,Sunrisers Hyderabad,189.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1359537,2023-05-16,Lucknow Super Giants,Mumbai Indians,178.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1359538,2023-05-17,Delhi Capitals,Punjab Kings,214.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1359539,2023-05-18,Sunrisers Hyderabad,Royal Challengers Bangalore,187.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1359540,2023-05-19,Punjab Kings,Rajasthan Royals,188.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1359541,2023-05-20,Chennai Super Kings,Delhi Capitals,224.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1359542,2023-05-20,Lucknow Super Giants,Kolkata Knight Riders,177.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1359543,2023-05-21,Sunrisers Hyderabad,Mumbai Indians,201.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1359544,2023-05-21,Royal Challengers Bangalore,Gujarat Titans,198.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1370350,2023-05-23,Chennai Super Kings,Gujarat Titans,173.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1370351,2023-05-24,Mumbai Indians,Lucknow Super Giants,183.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1370352,2023-05-26,Gujarat Titans,Mumbai Indians,234.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1370353,2023-05-29,Gujarat Titans,Chennai Super Kings,171.0,15.0,D/L,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1422119,2024-03-22,Royal Challengers Bengaluru,Chennai Super Kings,174.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1422120,2024-03-23,Delhi Capitals,Punjab Kings,175.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1422121,2024-03-23,Kolkata Knight Riders,Sunrisers Hyderabad,209.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1422122,2024-03-24,Rajasthan Royals,Lucknow Super Giants,194.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1422123,2024-03-24,Gujarat Titans,Mumbai Indians,169.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1422124,2024-03-25,Punjab Kings,Royal Challengers Bengaluru,177.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1422125,2024-03-26,Chennai Super Kings,Gujarat Titans,207.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1422126,2024-03-27,Sunrisers Hyderabad,Mumbai Indians,278.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1422127,2024-03-28,Rajasthan Royals,Delhi Capitals,186.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1422128,2024-03-29,Royal Challengers Bengaluru,Kolkata Knight Riders,183.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1422129,2024-03-30,Lucknow Super Giants,Punjab Kings,200.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1422130,2024-03-31,Sunrisers Hyderabad,Gujarat Titans,163.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1422131,2024-03-31,Delhi Capitals,Chennai Super Kings,192.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1422132,2024-04-01,Mumbai Indians,Rajasthan Royals,126.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1422133,2024-04-02,Lucknow Super Giants,Royal Challengers Bengaluru,182.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1422134,2024-04-03,Kolkata Knight Riders,Delhi Capitals,273.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1422135,2024-04-04,Gujarat Titans,Punjab Kings,200.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1422136,2024-04-05,Chennai Super Kings,Sunrisers Hyderabad,166.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1422137,2024-04-06,Royal Challengers Bengaluru,Rajasthan Royals,184.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1422138,2024-04-07,Mumbai Indians,Delhi Capitals,235.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1422139,2024-04-07,Lucknow Super Giants,Gujarat Titans,164.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1426260,2024-04-08,Kolkata Knight Riders,Chennai Super Kings,138.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1426261,2024-04-09,Sunrisers Hyderabad,Punjab Kings,183.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1426262,2024-04-10,Rajasthan Royals,Gujarat Titans,197.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1426263,2024-04-11,Royal Challengers Bengaluru,Mumbai Indians,197.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1426264,2024-04-12,Lucknow Super Giants,Delhi Capitals,168.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1426265,2024-04-13,Punjab Kings,Rajasthan Royals,148.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1426266,2024-04-14,Lucknow Super Giants,Kolkata Knight Riders,162.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1426267,2024-04-14,Chennai Super Kings,Mumbai Indians,207.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1426268,2024-04-15,Sunrisers Hyderabad,Royal Challengers Bengaluru,288.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1426269,2024-04-16,Kolkata Knight Riders,Rajasthan Royals,224.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1426270,2024-04-17,Gujarat Titans,Delhi Capitals,90.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1426271,2024-04-18,Mumbai Indians,Punjab Kings,193.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1426272,2024-04-19,Chennai Super Kings,Lucknow Super Giants,177.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1426273,2024-04-20,Sunrisers Hyderabad,Delhi Capitals,267.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1426274,2024-04-21,Kolkata Knight Riders,Royal Challengers Bengaluru,223.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1426275,2024-04-21,Punjab Kings,Gujarat Titans,143.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1426276,2024-04-22,Mumbai Indians,Rajasthan Royals,180.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1426277,2024-04-23,Chennai Super Kings,Lucknow Super Giants,211.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1426278,2024-04-24,Delhi Capitals,Gujarat Titans,225.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1426279,2024-04-25,Royal Challengers Bengaluru,Sunrisers Hyderabad,207.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1426280,2024-04-26,Kolkata Knight Riders,Punjab Kings,262.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1426281,2024-04-27,Delhi Capitals,Mumbai Indians,258.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1426282,2024-04-27,Lucknow Super Giants,Rajasthan Royals,197.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1426283,2024-04-28,Gujarat Titans,Royal Challengers Bengaluru,201.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1426284,2024-04-28,Chennai Super Kings,Sunrisers Hyderabad,213.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1426285,2024-04-29,Delhi Capitals,Kolkata Knight Riders,154.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1426286,2024-04-30,Mumbai Indians,Lucknow Super Giants,145.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1426287,2024-05-01,Chennai Super Kings,Punjab Kings,163.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1426288,2024-05-02,Sunrisers Hyderabad,Rajasthan Royals,202.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1426289,2024-05-03,Kolkata Knight Riders,Mumbai Indians,170.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1426290,2024-05-04,Gujarat Titans,Royal Challengers Bengaluru,148.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1426291,2024-05-05,Chennai Super Kings,Punjab Kings,168.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1426292,2024-05-05,Kolkata Knight Riders,Lucknow Super Giants,236.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1426293,2024-05-06,Sunrisers Hyderabad,Mumbai Indians,174.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1426294,2024-05-07,Delhi Capitals,Rajasthan Royals,222.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1426295,2024-05-08,Lucknow Super Giants,Sunrisers Hyderabad,166.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1426296,2024-05-09,Royal Challengers Bengaluru,Punjab Kings,242.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1426297,2024-05-10,Gujarat Titans,Chennai Super Kings,232.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1426298,2024-05-11,Kolkata Knight Riders,Mumbai Indians,158.0,16.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1426299,2024-05-12,Rajasthan Royals,Chennai Super Kings,142.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1426300,2024-05-12,Royal Challengers Bengaluru,Delhi Capitals,188.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1426302,2024-05-14,Delhi Capitals,Lucknow Super Giants,209.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1426303,2024-05-15,Rajasthan Royals,Punjab Kings,145.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1426305,2024-05-17,Lucknow Super Giants,Mumbai Indians,215.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1426306,2024-05-18,Royal Challengers Bengaluru,Chennai Super Kings,219.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1426307,2024-05-19,Punjab Kings,Sunrisers Hyderabad,215.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1426309,2024-05-21,Sunrisers Hyderabad,Kolkata Knight Riders,160.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1426310,2024-05-22,Royal Challengers Bengaluru,Rajasthan Royals,173.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1426311,2024-05-24,Sunrisers Hyderabad,Rajasthan Royals,176.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1426312,2024-05-26,Sunrisers Hyderabad,Kolkata Knight Riders,114.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1473438,2025-03-22,Kolkata Knight Riders,Royal Challengers Bengaluru,175.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1473439,2025-03-23,Sunrisers Hyderabad,Rajasthan Royals,287.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1473440,2025-03-23,Mumbai Indians,Chennai Super Kings,156.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1473441,2025-03-24,Lucknow Super Giants,Delhi Capitals,210.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1473442,2025-03-25,Punjab Kings,Gujarat Titans,244.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1473443,2025-03-26,Rajasthan Royals,Kolkata Knight Riders,152.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1473444,2025-03-27,Sunrisers Hyderabad,Lucknow Super Giants,191.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1473445,2025-03-28,Royal Challengers Bengaluru,Chennai Super Kings,197.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1473446,2025-03-29,Gujarat Titans,Mumbai Indians,197.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1473447,2025-03-30,Sunrisers Hyderabad,Delhi Capitals,164.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1473448,2025-03-30,Rajasthan Royals,Chennai Super Kings,183.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1473449,2025-03-31,Kolkata Knight Riders,Mumbai Indians,117.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1473450,2025-04-01,Lucknow Super Giants,Punjab Kings,172.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1473451,2025-04-02,Royal Challengers Bengaluru,Gujarat Titans,170.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1473452,2025-04-03,Kolkata Knight Riders,Sunrisers Hyderabad,201.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1473453,2025-04-04,Lucknow Super Giants,Mumbai Indians,204.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1473454,2025-04-05,Delhi Capitals,Chennai Super Kings,184.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1473455,2025-04-05,Rajasthan Royals,Punjab Kings,206.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1473456,2025-04-08,Lucknow Super Giants,Kolkata Knight Riders,239.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1473457,2025-04-06,Sunrisers Hyderabad,Gujarat Titans,153.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1473458,2025-04-07,Royal Challengers Bengaluru,Mumbai Indians,222.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1473459,2025-04-08,Punjab Kings,Chennai Super Kings,220.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1473460,2025-04-09,Gujarat Titans,Rajasthan Royals,218.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1473461,2025-04-10,Royal Challengers Bengaluru,Delhi Capitals,164.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1473462,2025-04-11,Chennai Super Kings,Kolkata Knight Riders,104.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1473463,2025-04-12,Gujarat Titans,Lucknow Super Giants,181.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1473464,2025-04-12,Punjab Kings,Sunrisers Hyderabad,246.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1473465,2025-04-13,Rajasthan Royals,Royal Challengers Bengaluru,174.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1473466,2025-04-13,Mumbai Indians,Delhi Capitals,206.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1473467,2025-04-14,Lucknow Super Giants,Chennai Super Kings,167.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1473468,2025-04-15,Punjab Kings,Kolkata Knight Riders,112.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1473469,2025-04-16,Delhi Capitals,Rajasthan Royals,189.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1473470,2025-04-17,Sunrisers Hyderabad,Mumbai Indians,163.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1473471,2025-04-18,Royal Challengers Bengaluru,Punjab Kings,96.0,14.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1473472,2025-04-19,Delhi Capitals,Gujarat Titans,204.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1473473,2025-04-19,Lucknow Super Giants,Rajasthan Royals,181.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1473474,2025-04-20,Punjab Kings,Royal Challengers Bengaluru,158.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1473475,2025-04-20,Chennai Super Kings,Mumbai Indians,177.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1473476,2025-04-21,Gujarat Titans,Kolkata Knight Riders,199.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1473477,2025-04-22,Lucknow Super Giants,Delhi Capitals,160.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1473478,2025-04-23,Sunrisers Hyderabad,Mumbai Indians,144.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1473479,2025-04-24,Royal Challengers Bengaluru,Rajasthan Royals,206.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1473480,2025-04-25,Chennai Super Kings,Sunrisers Hyderabad,155.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1473481,2025-04-26,Punjab Kings,Kolkata Knight Riders,202.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1473482,2025-04-27,Mumbai Indians,Lucknow Super Giants,216.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1473483,2025-04-27,Delhi Capitals,Royal Challengers Bengaluru,163.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1473484,2025-04-28,Gujarat Titans,Rajasthan Royals,210.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1473485,2025-04-29,Kolkata Knight Riders,Delhi Capitals,205.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1473486,2025-04-30,Chennai Super Kings,Punjab Kings,191.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1473487,2025-05-01,Mumbai Indians,Rajasthan Royals,218.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1473488,2025-05-02,Gujarat Titans,Sunrisers Hyderabad,225.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1473489,2025-05-03,Royal Challengers Bengaluru,Chennai Super Kings,214.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1473490,2025-05-04,Kolkata Knight Riders,Rajasthan Royals,207.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1473491,2025-05-04,Punjab Kings,Lucknow Super Giants,237.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1473492,2025-05-05,Delhi Capitals,,,,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1473493,2025-05-06,Mumbai Indians,Gujarat Titans,147.0,19.0,D/L,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1473494,2025-05-07,Kolkata Knight Riders,Chennai Super Kings,180.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1473495,2025-05-08,Punjab Kings,,,,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1473497,2025-05-18,Punjab Kings,Rajasthan Royals,220.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1473498,2025-05-18,Delhi Capitals,Gujarat Titans,200.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1473499,2025-05-19,Lucknow Super Giants,Sunrisers Hyderabad,206.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1473500,2025-05-20,Chennai Super Kings,Rajasthan Royals,188.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1473501,2025-05-21,Mumbai Indians,Delhi Capitals,181.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1473502,2025-05-22,Lucknow Super Giants,Gujarat Titans,236.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1473503,2025-05-23,Sunrisers Hyderabad,Royal Challengers Bengaluru,232.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1473504,2025-05-25,Chennai Super Kings,Gujarat Titans,231.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1473505,2025-05-25,Sunrisers Hyderabad,Kolkata Knight Riders,279.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1473506,2025-05-26,Mumbai Indians,Punjab Kings,185.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1473507,2025-05-27,Lucknow Super Giants,Royal Challengers Bengaluru,228.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1473508,2025-05-29,Punjab Kings,Royal Challengers Bengaluru,102.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1473509,2025-05-30,Mumbai Indians,Gujarat Titans,229.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1473510,2025-06-01,Mumbai Indians,Punjab Kings,204.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1473511,2025-06-03,Royal Challengers Bengaluru,Punjab Kings,191.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/
+1485779,2025-05-24,Punjab Kings,Delhi Capitals,207.0,20.0,,Cricsheet,https://cricsheet.org/downloads/ipl_json.zip,https://opendatacommons.org/licenses/by/1-0/

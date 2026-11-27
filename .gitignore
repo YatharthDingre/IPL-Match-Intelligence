@@ -1,0 +1,19 @@
+# Raw dataset — download from Kaggle (see README); never committed
+data/IPL original.csv
+*.csv
+!data/reference/*.csv
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Trained model artifacts — regenerate with notebooks/18_save_final_models.ipynb
+models/
+*.pkl
+*.joblib
+
+# OS
+.DS_Store
