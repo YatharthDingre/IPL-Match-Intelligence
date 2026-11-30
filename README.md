@@ -35,10 +35,11 @@ plus a manual-input **Streamlit app** for demonstration (no live feed).
 │   ├── 14–15  hyperparameter tuning + probability calibration
 │   ├── 16–17  frozen-model tests on the unseen 2025 season
 │   ├── 18     save final models (models/final_v1)
-│   └── 19–20  boosting experiments (exploratory only)
+│   ├── 19–20  boosting experiments (exploratory only)
+│   └── 21–22  K-Means and logistic-GD experiments (report-only)
 ├── figures/               # charts used in the report
 ├── data/reference/        # small audit reference tables
-├── report/                # print-ready project report (PDF + DOCX)
+├── report/                # final report with cover page (Yatharth_09074_MLProject.pdf + .docx)
 ├── poster/                # A4 project poster
 └── presentation/          # final slide deck
 ```
@@ -61,6 +62,8 @@ streamlit run app.py               # Apple Silicon: .venv/bin/python -m streamli
 - **Logistic regression vs random forests** for the win-probability task
 - **Random forests** for the three next-over targets; **probability calibration** for 10+ runs
 - **PCA experiment**: 3 components keep 96.21% variance, but the no-PCA model scored better (Brier 0.185 vs 0.189) → not deployed
+- **K-Means clustering** (experiment): k = 2 is the best of k = 2…8 (silhouette 0.395) and separates early chases from later ones on a PCA plane — reported only
+- **Gradient-descent study** (experiment): logistic-regression loss at learning rate 0.5 converges to 0.4563, matching scikit-learn — reported only
 - **Boosting** (AdaBoost, XGBoost) explored as an extra experiment only — not deployed
 
 ## Results — frozen models on the unseen 2025 season
